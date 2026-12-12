@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prodwok.app/sitemap.xml
+Sitemap: https://prodwok.com/sitemap.xml
