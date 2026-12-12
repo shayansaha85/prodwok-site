@@ -76,7 +76,8 @@ button {
 }
 
 code, kbd, .mono {
-  font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-family: Consolas, ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, monospace;
+  letter-spacing: 0;
 }
 
 :focus-visible {
@@ -431,7 +432,7 @@ code, kbd, .mono {
 }
 
 .feature-kicker {
-  font-family: "SF Mono", ui-monospace, monospace;
+  font-family: Consolas, ui-monospace, monospace;
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -486,12 +487,40 @@ code, kbd, .mono {
   color: hsl(var(--secondary-foreground));
 }
 
-/* Split Download & Support */
-.split-grid {
-  display: grid;
-  grid-template-columns: 1fr;
+/* Horizontal Download & Support */
+.download-stack {
+  display: flex;
+  flex-direction: column;
   gap: 1rem;
-  align-items: stretch;
+}
+
+.download-panel {
+  gap: 1.15rem;
+}
+
+.download-hero-row {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.download-primary {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.65rem;
+  max-width: 36rem;
+}
+
+.download-cta-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+  flex-shrink: 0;
 }
 
 .panel-card {
@@ -518,6 +547,103 @@ code, kbd, .mono {
   align-items: center;
   gap: 0.75rem;
   margin-top: 0.25rem;
+}
+
+.checksum-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--secondary) / 0.55);
+}
+
+.checksum-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: hsl(var(--muted-foreground));
+  flex-shrink: 0;
+}
+
+.copy-btn {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.35rem;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: hsl(var(--muted-foreground));
+  flex-shrink: 0;
+  transition: background-color 140ms, color 140ms, border-color 140ms;
+}
+
+.copy-btn:hover {
+  background: hsl(var(--accent));
+  color: hsl(var(--foreground));
+}
+
+.checksum-value {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: hsl(var(--foreground));
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  user-select: all;
+}
+
+.checksum-value::-webkit-scrollbar {
+  display: none;
+}
+
+.install-callout {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: var(--radius);
+  background: hsl(var(--secondary) / 0.38);
+}
+
+.install-callout-icon {
+  flex-shrink: 0;
+  margin-top: 0.18rem;
+  color: hsl(var(--muted-foreground));
+}
+
+.install-note {
+  line-height: 1.65;
+}
+
+.install-note strong {
+  color: hsl(var(--foreground));
+}
+
+.ui-flow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  white-space: nowrap;
+}
+
+.ui-chip {
+  display: inline-block;
+  padding: 0.02rem 0.42rem;
+  border-radius: 0.35rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+  color: hsl(var(--foreground));
+  font-size: 0.73rem;
+  font-weight: 500;
+  line-height: 1.45;
+  white-space: nowrap;
 }
 
 .storage-note {
@@ -672,6 +798,37 @@ kbd {
   gap: 1rem;
 }
 
+.modal-dialog-wide {
+  max-width: 35rem;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.9rem;
+}
+
+.modal-dialog-wide .checksum-value {
+  font-size: 0.7rem;
+}
+
+.install-steps {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  line-height: 1.55;
+}
+
+.install-steps strong {
+  color: hsl(var(--foreground));
+}
+
+.modal-footer-row {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 0.15rem;
+}
+
 .modal-close {
   position: absolute;
   top: 0.75rem;
@@ -709,8 +866,13 @@ kbd {
 }
 
 @media (min-width: 820px) {
-  .split-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .download-hero-row {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .download-cta-col {
+    align-items: flex-end;
   }
 
   .support-panel {

@@ -174,34 +174,76 @@
     });
   });
 
-  // Support Developer modal
+  // Inbuilt page modals (Support Developer & Download Instructions)
   const supportModal = document.getElementById('support-modal');
   const closeModalBtn = document.getElementById('close-support-modal');
+  const downloadModal = document.getElementById('download-modal');
+  const closeDownloadBtn = document.getElementById('close-download-modal');
+  let activeModal = null;
   let lastOpener = null;
 
-  function openSupportModal(opener) {
+  function openModal(modal, focusTarget, opener) {
+    if (!modal) return;
+    if (activeModal && activeModal !== modal) {
+      activeModal.setAttribute('hidden', '');
+    }
     lastOpener = opener || null;
-    supportModal?.removeAttribute('hidden');
-    closeModalBtn?.focus();
+    activeModal = modal;
+    modal.removeAttribute('hidden');
+    focusTarget?.focus();
   }
 
-  function closeSupportModal() {
-    supportModal?.setAttribute('hidden', '');
+  function closeActiveModal() {
+    if (!activeModal) return;
+    activeModal.setAttribute('hidden', '');
+    activeModal = null;
     if (lastOpener && typeof lastOpener.focus === 'function') {
       lastOpener.focus();
     }
   }
 
   document.querySelectorAll('[data-open-support]').forEach((btn) => {
-    btn.addEventListener('click', () => openSupportModal(btn));
+    btn.addEventListener('click', () => openModal(supportModal, closeModalBtn, btn));
   });
-  closeModalBtn?.addEventListener('click', closeSupportModal);
-  supportModal?.addEventListener('click', (e) => {
-    if (e.target === supportModal) closeSupportModal();
+  document.querySelectorAll('a[download="prodwok-setup.exe"]').forEach((link) => {
+    link.addEventListener('click', () => openModal(downloadModal, closeDownloadBtn, link));
+  });
+
+  closeModalBtn?.addEventListener('click', closeActiveModal);
+  document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+    btn.addEventListener('click', closeActiveModal);
+  });
+  [supportModal, downloadModal].forEach((modal) => {
+    modal?.addEventListener('click', (e) => {
+      if (e.target === modal) closeActiveModal();
+    });
   });
   window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && supportModal && !supportModal.hasAttribute('hidden')) {
-      closeSupportModal();
+    if (e.key === 'Escape' && activeModal) {
+      closeActiveModal();
     }
+  });
+
+  // Copy installer SHA-256 checksum (works in both download section and popup)
+  const shaEl = document.getElementById('installer-sha256');
+  document.querySelectorAll('[data-copy-sha256]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const targetEl = btn.closest('.checksum-bar')?.querySelector('.checksum-value') || shaEl;
+      const hash = targetEl?.textContent?.trim();
+      if (!hash) return;
+      try {
+        await navigator.clipboard.writeText(hash);
+        btn.textContent = 'Copied';
+        setTimeout(() => {
+          btn.textContent = 'Copy';
+        }, 1500);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(targetEl);
+        const sel = window.getSelection();
+        sel?.removeAllRanges();
+        sel?.addRange(range);
+      }
+    });
   });
 })();

@@ -376,20 +376,47 @@
 
       <!-- Storage + Download + Support -->
       <section id="download" class="section">
-        <div class="container split-grid">
-          <div class="card panel-card">
-            <span class="badge">Windows 10 / 11 (x64)</span>
-            <h2 style="font-size: 1.5rem; margin-top: 0.75rem;">Download prodwok</h2>
-            <p class="muted-copy">
-              Run <code class="mono">prodwok-setup.exe</code> to install prodwok natively on
-              Windows with Desktop &amp; Start Menu shortcuts—runs 100% offline with zero internet required.
-            </p>
-            <div class="action-row">
-              <a href="downloads/prodwok-setup.exe" download="prodwok-setup.exe" class="btn btn-primary btn-lg">
-                Download Installer (88.5 MB)
-              </a>
-              <span class="muted-small">Version 1.0.0 · Windows x64 Setup</span>
+        <div class="container download-stack">
+          <div class="card panel-card download-panel">
+            <div class="download-hero-row">
+              <div class="download-primary">
+                <span class="badge">Windows 10 / 11 (x64)</span>
+                <h2 style="font-size: 1.5rem;">Download prodwok</h2>
+                <p class="muted-copy">
+                  Run <code class="mono">prodwok-setup.exe</code> to install prodwok natively on
+                  Windows with Desktop &amp; Start Menu shortcuts—runs 100% offline with zero internet required.
+                </p>
+              </div>
+              <div class="download-cta-col">
+                <a href="downloads/prodwok-setup.exe" download="prodwok-setup.exe" class="btn btn-primary btn-lg">
+                  Download Installer (88.5 MB)
+                </a>
+                <span class="muted-small">Version 1.0.0 · Windows x64 Setup</span>
+              </div>
             </div>
+
+            <div class="checksum-bar">
+              <span class="checksum-label">SHA-256</span>
+              <code id="installer-sha256" class="mono checksum-value">016ee5c8668954d8e56a6b87ce8f22d4915cbb295232974ab0282ce6985d4af5</code>
+              <button type="button" class="copy-btn" data-copy-sha256 aria-label="Copy SHA-256 checksum">
+                Copy
+              </button>
+            </div>
+
+            <div class="install-callout">
+              <svg class="install-callout-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M12 8v4"/>
+                <path d="M12 16h.01"/>
+              </svg>
+              <p class="muted-small install-note">
+                <strong>First-time Windows prompt:</strong> SmartScreen may ask to confirm new
+                independent apps. Click
+                <span class="ui-flow"><span class="ui-chip">More info</span> → <span class="ui-chip">Run anyway</span></span>
+                to install, or verify the installer with the checksum above.
+              </p>
+            </div>
+
             <div class="storage-note">
               <strong>Local-first storage:</strong> Saves to <code class="mono">Documents\.prodwok\prodwok-data.json</code>, any custom folder, or local IndexedDB with 1-click JSON backup &amp; restore.
             </div>
@@ -536,6 +563,54 @@
           <p class="muted-small">
             <a href="mailto:prodwok.support@gmail.com" class="text-link">prodwok.support@gmail.com</a>
           </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Download & Install Modal -->
+    <div
+      id="download-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="download-modal-title"
+      hidden
+    >
+      <div class="card modal-dialog modal-dialog-wide">
+        <button
+          id="close-download-modal"
+          type="button"
+          class="btn btn-ghost btn-icon modal-close"
+          data-close-modal
+          aria-label="Close download instructions modal"
+        >
+          ✕
+        </button>
+        <span class="badge">Downloading · v1.0.0 (88.5 MB)</span>
+        <h3 id="download-modal-title" style="font-size: 1.1rem; font-weight: 600;">
+          Installing prodwok on Windows
+        </h3>
+        <ol class="install-steps muted-small">
+          <li>
+            Open <code class="mono">prodwok-setup.exe</code> from your browser downloads once it
+            finishes.
+          </li>
+          <li>
+            <strong>First-time Windows prompt:</strong> SmartScreen may ask to confirm new
+            independent apps. Click
+            <span class="ui-flow"><span class="ui-chip">More info</span> → <span class="ui-chip">Run anyway</span></span>
+            to install, or verify the installer with the checksum below.
+          </li>
+        </ol>
+        <div class="checksum-bar">
+          <span class="checksum-label">SHA-256</span>
+          <code class="mono checksum-value">016ee5c8668954d8e56a6b87ce8f22d4915cbb295232974ab0282ce6985d4af5</code>
+          <button type="button" class="copy-btn" data-copy-sha256 aria-label="Copy SHA-256 checksum">
+            Copy
+          </button>
+        </div>
+        <div class="modal-footer-row">
+          <button type="button" class="btn btn-primary" data-close-modal>Got it</button>
         </div>
       </div>
     </div>
