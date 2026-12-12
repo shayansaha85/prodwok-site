@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>prodwok - Offline-First All-in-One Productivity App for Windows</title>
+    <meta
+      name="description"
+      content="prodwok is an all-in-one offline productivity app for Windows with To-Do lists, Pomodoro timer, Kanban boards, Calendar, Habits, Expenses, Rich Notes, Whiteboard, and 11 built-in Mini Tools."
+    />
+    <meta
+      name="keywords"
+      content="prodwok, offline productivity app, windows productivity software, pomodoro timer, kanban board, todo list, meeting notes, whiteboard, expense tracker, local-first workspace"
+    />
+    <meta name="author" content="prodwok" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <link rel="canonical" href="https://prodwok.app/" />
+
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0e10" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link rel="apple-touch-icon" href="assets/logo.png" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="prodwok" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://prodwok.app/" />
+    <meta property="og:title" content="prodwok — Offline-First All-in-One Productivity App" />
+    <meta
+      property="og:description"
+      content="Tasks, Pomodoro, Kanban boards, Calendar, Habits, Expenses, Notes, Whiteboard, and 11 Mini Tools in one local-first Windows app."
+    />
+    <meta property="og:image" content="assets/og-banner.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="prodwok brand logo and wordmark" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="prodwok — Offline-First All-in-One Productivity App" />
+    <meta
+      name="twitter:description"
+      content="Stay focused and organized without cloud lock-in. Download prodwok for Windows and run 100% offline."
+    />
+    <meta name="twitter:image" content="assets/og-banner.png" />
+    <meta name="twitter:image:alt" content="prodwok brand logo and wordmark" />
+
+    <!-- Prevent theme flash before CSS paints -->
+    <script>
+      (function () {
+        var t = localStorage.getItem('prodwok-website-theme') || 'system';
+        var d = t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (d) document.documentElement.classList.add('dark');
+      })();
+    </script>
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "prodwok",
+            "url": "https://prodwok.app/",
+            "description": "Offline-first all-in-one productivity app for Windows."
+          },
+          {
+            "@type": "Organization",
+            "name": "prodwok",
+            "url": "https://prodwok.app/",
+            "email": "prodwok.support@gmail.com",
+            "logo": "https://prodwok.app/assets/logo.png",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "email": "prodwok.support@gmail.com",
+              "contactType": "customer support"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "prodwok",
+            "applicationCategory": "ProductivityApplication",
+            "operatingSystem": "Windows 10, Windows 11",
+            "softwareVersion": "1.0.0",
+            "fileSize": "88.5MB",
+            "downloadUrl": "https://prodwok.app/downloads/prodwok-setup.exe",
+            "screenshot": [
+              "https://prodwok.app/assets/screenshots/light/dashboard.png",
+              "https://prodwok.app/assets/screenshots/light/todo.png",
+              "https://prodwok.app/assets/screenshots/light/pomodoro.png",
+              "https://prodwok.app/assets/screenshots/light/kanban.png",
+              "https://prodwok.app/assets/screenshots/light/calendar.png",
+              "https://prodwok.app/assets/screenshots/light/habits.png",
+              "https://prodwok.app/assets/screenshots/light/countdowns.png",
+              "https://prodwok.app/assets/screenshots/light/expenses.png",
+              "https://prodwok.app/assets/screenshots/light/journal.png",
+              "https://prodwok.app/assets/screenshots/light/notes.png",
+              "https://prodwok.app/assets/screenshots/light/meeting-notes.png",
+              "https://prodwok.app/assets/screenshots/light/read-later.png"
+            ],
+            "description": "All-in-one offline Windows productivity app featuring Dashboard, To-Do List, Pomodoro timer with ambient sound, Kanban boards, Calendar, Habits, Countdowns, Expenses with PDF statements, Daily Journal, Rich Notes with underline & tables, Whiteboard, and 11 Mini Tools.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "100% offline local-first storage (Documents/.prodwok/prodwok-data.json or IndexedDB)",
+              "To-Do list with priorities, subtasks, tags, and recurring tasks",
+              "Pomodoro timer with Zen mode and built-in ambient audio",
+              "Drag-and-drop Kanban boards with custom column colors",
+              "Calendar, Habit streaks, and Countdown trackers",
+              "Expense ledger with monthly budgets and PDF financial statement export",
+              "Rich Notes & Meeting Notes with bold, italic, underline, checklists, tables, and Markdown export",
+              "Interactive Whiteboard canvas and Read Later bookmarks",
+              "11 built-in Mini Tools (Calculator, World Clock, QR Generator, Password, Units, Base, Markdown, JSON, XML, Regex, Crypto)"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does prodwok require an internet connection or account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Once installed, prodwok runs 100% natively offline on Windows with zero sign-up or cloud tracking."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where is my prodwok data stored?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can store everything in your laptop folder (Documents/.prodwok/prodwok-data.json), choose any custom folder, or use local IndexedDB, plus export/import full JSON backups anytime."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I install the Windows app?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Download prodwok-setup.exe and run the Windows setup wizard to install prodwok with Desktop and Start Menu shortcuts."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I export and back up my prodwok data?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. You can export and restore full JSON backups anytime, plus export Notes as Markdown and Expenses as styled PDF statements."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="sr-only" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-link" aria-label="prodwok home">
+          <img src="assets/logo.png" alt="prodwok icon" width="28" height="28" class="brand-mark" />
+          <img src="assets/wordmark.png" alt="prodwok" width="76" height="18" class="brand-wordmark" />
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#screenshots">Screenshots</a>
+          <a href="#features">Features</a>
+          <a href="#download">Download</a>
+          <a href="#support">Support</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-outline" data-open-support>
+            <svg class="heart-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span>Support</span>
+          </button>
+
+          <button
+            id="theme-toggle"
+            type="button"
+            class="btn btn-outline"
+            aria-label="Theme: system. Click to switch."
+            title="Switch theme (Light / Dark / System)"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span id="theme-label">System</span>
+          </button>
+
+          <a href="downloads/prodwok-setup.exe" download="prodwok-setup.exe" class="btn btn-primary">
+            Download
+          </a>
+
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="btn btn-outline btn-icon mobile-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="#support">Support Developer</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Centered Minimalist Hero -->
+      <section id="top" class="hero">
+        <div class="container hero-center">
+          <span class="badge">v1.0.0 · Native Windows App · 100% Offline</span>
+          <h1 class="hero-title">
+            One calm workspace. <span>Zero cloud lock-in.</span>
+          </h1>
+          <p class="hero-lead">
+            Tasks, Pomodoro, Kanban boards, Calendar, Habits, Expenses, Rich Notes, Whiteboard, and
+            11 Mini Tools—bundled into one fast, local-first Windows app.
+          </p>
+          <div class="hero-cta">
+            <a href="downloads/prodwok-setup.exe" download="prodwok-setup.exe" class="btn btn-primary btn-lg">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Download for Windows</span>
+            </a>
+            <button type="button" class="btn btn-outline btn-lg" data-open-support>
+              <svg class="heart-icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              <span>Support Developer</span>
+            </button>
+          </div>
+          <p class="hero-submeta">
+            Free · No account required · Saves directly to <code class="mono">Documents\.prodwok</code>
+          </p>
+        </div>
+
+        <!-- Real App Screenshot Showcase -->
+        <div id="screenshots" class="container showcase-wrap">
+          <div class="showcase-tabs" role="tablist" aria-label="App screenshots">
+            <button type="button" class="shot-tab" role="tab" aria-selected="true" data-shot="dashboard">Dashboard</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="todo">To-Do List</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="pomodoro">Pomodoro</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="kanban">Kanban</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="calendar">Calendar</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="habits">Habits</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="countdowns">Countdowns</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="expenses">Expenses</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="journal">Daily Journal</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="notes">Notes</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="meeting-notes">Meeting Notes</button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="read-later">Read Later</button>
+          </div>
+
+          <figure class="card shot-frame">
+            <img
+              id="active-screenshot"
+              src="assets/screenshots/light/dashboard.png"
+              alt="prodwok Dashboard showing active Pomodoro timer, today's tasks, upcoming deadlines, and 7-day productivity chart"
+              width="2040"
+              height="1260"
+            />
+            <figcaption class="shot-caption-bar">
+              <div id="active-caption" class="shot-caption-text">
+                <strong>Dashboard</strong> — Live Pomodoro timer, today’s tasks, upcoming deadlines, 7-day analytics, and daily habits at a glance.
+              </div>
+              <div class="shot-nav">
+                <span id="shot-counter" class="mono muted-small">1 / 12</span>
+                <button id="shot-prev" type="button" class="btn btn-outline btn-sm" aria-label="Previous screenshot">←</button>
+                <button id="shot-next" type="button" class="btn btn-outline btn-sm" aria-label="Next screenshot">→</button>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Concise Features Grid -->
+      <section id="features" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Everything essential, nothing extra</h2>
+            <p>Fifteen connected modules and eleven utilities that work seamlessly offline.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card feature-card">
+              <span class="feature-kicker">Planning</span>
+              <h3>To-Do, Kanban &amp; Calendar</h3>
+              <p>Quick-add tasks with priorities, subtasks, recurring rules, drag-and-drop Kanban boards, and calendar timelines.</p>
+            </article>
+
+            <article class="card feature-card">
+              <span class="feature-kicker">Focus</span>
+              <h3>Pomodoro, Habits &amp; Countdowns</h3>
+              <p>Live focus timer with Zen mode, built-in Brown Noise, Rain &amp; Static audio, daily habit streaks, and pinned countdowns.</p>
+            </article>
+
+            <article class="card feature-card">
+              <span class="feature-kicker">Writing</span>
+              <h3>Notes, Meeting Notes &amp; Journal</h3>
+              <p>Rich editor with bold, italic, underline (<kbd>Ctrl+U</kbd>), checklists, tables, Markdown export, and action-item tasks.</p>
+            </article>
+
+            <article class="card feature-card">
+              <span class="feature-kicker">Finance</span>
+              <h3>Expenses &amp; PDF Statements</h3>
+              <p>Track income and budgets with daily cashflow charts and export styled monthly PDF statements in one click.</p>
+            </article>
+
+            <article class="card feature-card">
+              <span class="feature-kicker">Visual</span>
+              <h3>Whiteboard &amp; Read Later</h3>
+              <p>Sketch diagrams on a local canvas and organize saved articles with automatic site icons and favorites.</p>
+            </article>
+
+            <article class="card feature-card">
+              <span class="feature-kicker">Speed</span>
+              <h3>Command Palette &amp; Shortcuts</h3>
+              <p>Press <kbd>Ctrl + K</kbd> to jump anywhere, <kbd>Q</kbd> to add a task, <kbd>P</kbd> for Pomodoro, or <kbd>Shift + D</kbd> for theme.</p>
+            </article>
+          </div>
+
+          <div class="card mini-strip">
+            <div class="mini-strip-head">
+              <strong>11 Built-in Offline Mini Tools</strong>
+              <span>No external websites or ads</span>
+            </div>
+            <div class="pill-cloud">
+              <span>Calculator</span>
+              <span>World Clock &amp; Solar Map</span>
+              <span>QR Code (PNG / SVG)</span>
+              <span>Password Generator</span>
+              <span>Unit Converter</span>
+              <span>Number Base</span>
+              <span>Markdown Preview</span>
+              <span>JSON Beautifier</span>
+              <span>XML Beautifier</span>
+              <span>Regex Tester</span>
+              <span>Encoder / AES Crypto</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Storage + Download + Support -->
+      <section id="download" class="section">
+        <div class="container split-grid">
+          <div class="card panel-card">
+            <span class="badge">Windows 10 / 11 (x64)</span>
+            <h2 style="font-size: 1.5rem; margin-top: 0.75rem;">Download prodwok</h2>
+            <p class="muted-copy">
+              Run <code class="mono">prodwok-setup.exe</code> to install prodwok natively on
+              Windows with Desktop &amp; Start Menu shortcuts—runs 100% offline with zero internet required.
+            </p>
+            <div class="action-row">
+              <a href="downloads/prodwok-setup.exe" download="prodwok-setup.exe" class="btn btn-primary btn-lg">
+                Download Installer (88.5 MB)
+              </a>
+              <span class="muted-small">Version 1.0.0 · Windows x64 Setup</span>
+            </div>
+            <div class="storage-note">
+              <strong>Local-first storage:</strong> Saves to <code class="mono">Documents\.prodwok\prodwok-data.json</code>, any custom folder, or local IndexedDB with 1-click JSON backup &amp; restore.
+            </div>
+          </div>
+
+          <div id="support" class="card panel-card support-panel">
+            <div class="qr-frame">
+              <img
+                src="assets/support-qr.jpg"
+                alt="Scan QR code with Google Pay or UPI to support the developer"
+                width="156"
+                height="156"
+                loading="lazy"
+              />
+            </div>
+            <div class="support-copy">
+              <span class="badge">
+                <svg class="heart-icon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+                <span>Support the Developer</span>
+              </span>
+              <h2 style="font-size: 1.35rem;">Thank you for using prodwok!</h2>
+              <p class="muted-copy">
+                If prodwok helps you stay focused and organized, scan this QR code with Google Pay
+                or any UPI app to support ongoing development.
+              </p>
+              <p class="muted-small">
+                Contact: <a href="mailto:prodwok.support@gmail.com" class="text-link">prodwok.support@gmail.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Questions</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="card faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-1">
+                <span>Does prodwok require an internet connection or account?</span>
+                <span class="faq-sign" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-1" class="faq-answer" hidden>
+                No. Once installed, prodwok runs 100% natively offline on Windows with zero sign-up, telemetry, or cloud lock-in.
+              </div>
+            </div>
+
+            <div class="card faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+                <span>Where is my data stored on Windows?</span>
+                <span class="faq-sign" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-2" class="faq-answer" hidden>
+                By default, prodwok writes directly to <code class="mono">Documents\.prodwok\prodwok-data.json</code>, or any custom folder you choose, or local IndexedDB.
+              </div>
+            </div>
+
+            <div class="card faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+                <span>How do I install the Windows desktop app?</span>
+                <span class="faq-sign" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-3" class="faq-answer" hidden>
+                Download <code class="mono">prodwok-setup.exe</code> above and run the setup wizard to install prodwok with Desktop and Start Menu shortcuts.
+              </div>
+            </div>
+
+            <div class="card faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+                <span>Can I export and back up my prodwok data?</span>
+                <span class="faq-sign" aria-hidden="true">+</span>
+              </button>
+              <div id="faq-4" class="faq-answer" hidden>
+                Yes. You can export and restore full JSON backups anytime, plus export Notes as Markdown and Expenses as styled PDF statements.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div style="display: flex; align-items: center; gap: 0.6rem;">
+          <img src="assets/logo.png" alt="prodwok icon" width="20" height="20" class="brand-mark" style="width: 20px; height: 20px;" />
+          <span><strong>prodwok</strong> · Offline Windows productivity app</span>
+        </div>
+        <div class="footer-links">
+          <a href="#screenshots">Screenshots</a>
+          <a href="#features">Features</a>
+          <a href="#download">Download</a>
+          <a href="mailto:prodwok.support@gmail.com">prodwok.support@gmail.com</a>
+          <button type="button" class="link-btn" data-open-support>Support Developer</button>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Support Developer Modal -->
+    <div
+      id="support-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="support-modal-title"
+      hidden
+    >
+      <div class="card modal-dialog">
+        <button
+          id="close-support-modal"
+          type="button"
+          class="btn btn-ghost btn-icon modal-close"
+          aria-label="Close Support Developer modal"
+        >
+          ✕
+        </button>
+        <h3 id="support-modal-title" style="font-size: 1.05rem; font-weight: 600;">Support the Developer</h3>
+        <div class="qr-frame">
+          <img
+            src="assets/support-qr.jpg"
+            alt="Scan QR code with Google Pay or UPI to support the developer"
+            width="216"
+            height="216"
+            style="width: 13.5rem; height: 13.5rem;"
+          />
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+          <p style="font-size: 0.875rem; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 0.35rem;">
+            <svg class="heart-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span>Thank you for using prodwok!</span>
+          </p>
+          <p class="muted-small" style="line-height: 1.55;">
+            If prodwok helps you stay focused and organized, scan this QR code with Google Pay or
+            any UPI app to support ongoing development.
+          </p>
+          <p class="muted-small">
+            <a href="mailto:prodwok.support@gmail.com" class="text-link">prodwok.support@gmail.com</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

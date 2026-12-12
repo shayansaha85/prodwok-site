@@ -1,0 +1,17 @@
+{
+  "name": "prodwok",
+  "short_name": "prodwok",
+  "description": "All-in-one offline productivity app for Windows.",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#2942E0",
+  "background_color": "#f9fafc",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "494x493",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
