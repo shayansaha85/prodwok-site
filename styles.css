@@ -8,7 +8,7 @@
   --primary-foreground: 0 0% 99%;
   --secondary: 220 8% 95%;
   --secondary-foreground: 220 10% 22%;
-  --muted-foreground: 220 6% 45%;
+  --muted-foreground: 220 8% 35%;
   --accent: 220 8% 93%;
   --border: 220 9% 89%;
   --ring: 220 12% 20%;
@@ -25,7 +25,7 @@
   --primary-foreground: 220 12% 8%;
   --secondary: 220 8% 13%;
   --secondary-foreground: 220 10% 88%;
-  --muted-foreground: 220 6% 60%;
+  --muted-foreground: 220 8% 69%;
   --accent: 220 8% 15%;
   --border: 220 8% 17%;
   --ring: 220 10% 82%;
@@ -40,10 +40,7 @@
 
 html {
   scroll-behavior: smooth;
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Inter, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  letter-spacing: -0.012em;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 body {
@@ -278,7 +275,7 @@ code, kbd, .mono {
 
 .hero-title {
   font-size: clamp(2.25rem, 5vw, 3.5rem);
-  font-weight: 650;
+  font-weight: 700;
   letter-spacing: -0.04em;
 }
 
@@ -302,7 +299,7 @@ code, kbd, .mono {
 }
 
 .hero-submeta {
-  font-size: 0.78rem;
+  font-size: 0.82rem;
   color: hsl(var(--muted-foreground));
 }
 
@@ -404,7 +401,7 @@ code, kbd, .mono {
 
 .section-head h2 {
   font-size: clamp(1.5rem, 2.8vw, 2rem);
-  font-weight: 650;
+  font-weight: 700;
 }
 
 .section-head p {
@@ -537,7 +534,7 @@ code, kbd, .mono {
 }
 
 .muted-small {
-  font-size: 0.8rem;
+  font-size: 0.84rem;
   color: hsl(var(--muted-foreground));
 }
 
