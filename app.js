@@ -7,73 +7,73 @@
   // Theme-synced App Screenshot Switcher (12 sections, light & dark)
   const SHOTS = {
     dashboard: {
-      file: 'dashboard.png',
+      file: 'dashboard',
       alt: 'prodwok Dashboard showing active Pomodoro timer, today’s tasks, upcoming deadlines, and 7-day productivity chart',
       title: 'Dashboard',
       desc: 'Live Pomodoro timer, today’s tasks, upcoming deadlines, 7-day analytics, and daily habits at a glance.',
     },
     todo: {
-      file: 'todo.png',
+      file: 'todo',
       alt: 'prodwok To-Do List with natural-language quick add, priorities, tags, and Eisenhower Matrix toggle',
       title: 'To-Do List',
       desc: 'Natural-language quick add, priorities, subtasks, saved filters, and Eisenhower Matrix view.',
     },
     pomodoro: {
-      file: 'pomodoro.png',
+      file: 'pomodoro',
       alt: 'prodwok Pomodoro timer with focus presets, focus ring, ambient audio controls, and daily goal stats',
       title: 'Pomodoro',
       desc: 'Timestamp-synced focus intervals, Zen mode, ambient audio (Brown Noise, Rain, Static), and daily focus goals.',
     },
     kanban: {
-      file: 'kanban.png',
+      file: 'kanban',
       alt: 'prodwok Kanban Boards with Backlog, To Do, In Progress, Review, and Done columns',
       title: 'Kanban Boards',
       desc: 'Up to 5 full-width columns with drag-and-drop cards, custom column shades, priorities, and subtasks.',
     },
     calendar: {
-      file: 'calendar.png',
+      file: 'calendar',
       alt: 'prodwok Calendar & Planner with monthly grid, day plan sidebar, tasks, and .ics import',
       title: 'Calendar & Planner',
       desc: 'Day, Week, Month, and Year views linking plans, tasks, Kanban boards, and meeting notes—plus .ics import.',
     },
     habits: {
-      file: 'habits.png',
+      file: 'habits',
       alt: 'prodwok Habits tracker with daily check-ins, streaks, and weekly completion rates',
       title: 'Habits',
       desc: 'Daily habit check-ins, streak tracking, and consistency progress synced with your Dashboard.',
     },
     countdowns: {
-      file: 'countdowns.png',
+      file: 'countdowns',
       alt: 'prodwok Countdowns view showing pinned event and milestone countdown cards',
       title: 'Countdowns',
       desc: 'Pin important deadlines, launches, and milestones with live countdown cards.',
     },
     expenses: {
-      file: 'expenses.png',
+      file: 'expenses',
       alt: 'prodwok Expenses & Budget view with monthly budget progress, daily cashflow chart, and PDF export',
       title: 'Expenses & Budget',
       desc: 'Monthly budget tracking, incoming vs. outgoing cashflow charts, and styled PDF financial statement export.',
     },
     journal: {
-      file: 'journal.png',
+      file: 'journal',
       alt: 'prodwok Daily Journal with mood check-ins and private offline reflection entries',
       title: 'Daily Journal',
       desc: 'Private daily journaling with mood check-ins and searchable entry history.',
     },
     notes: {
-      file: 'notes.png',
+      file: 'notes',
       alt: 'prodwok Rich Notes editor with pinned notes list and formatting toolbar including Bold, Italic, Underline, and Checklists',
       title: 'Notes',
       desc: 'Pinned scratchpad and rich-text notes with Bold, Italic, Underline (Ctrl+U), lists, quotes, and code.',
     },
     'meeting-notes': {
-      file: 'meeting-notes.png',
+      file: 'meeting-notes',
       alt: 'prodwok Meeting Notes with structured template, attendees, linked Kanban board, tables, and action items',
       title: 'Meeting Notes',
       desc: 'Structured templates, attendees, tables, PDF/Markdown export, and one-click action-item conversion to tasks.',
     },
     'read-later': {
-      file: 'read-later.png',
+      file: 'read-later',
       alt: 'prodwok Read Later bookmarks manager with site icons, categories, and read/unread filters',
       title: 'Read Later',
       desc: 'Save links and articles locally with automatic website icons, categories, and favorites.',
@@ -86,19 +86,51 @@
   const shotTabs = Array.from(document.querySelectorAll('.shot-tab'));
   const shotPrev = document.getElementById('shot-prev');
   const shotNext = document.getElementById('shot-next');
+  const prefetchedShots = new Set();
   let activeShotIdx = 0;
+
+  function getShotPaths(key) {
+    const data = key ? SHOTS[key] : null;
+    if (!data) return null;
+    const folder = root.classList.contains('dark') ? 'dark' : 'light';
+    const base = `assets/screenshots/${folder}/${data.file}`;
+    return {
+      data,
+      src: `${base}.webp`,
+      srcset: `${base}-1024.webp 1024w, ${base}.webp 2040w`,
+    };
+  }
+
+  function prefetchShot(index) {
+    if (shotTabs.length === 0) return;
+    const safeIdx = (index + shotTabs.length) % shotTabs.length;
+    const key = shotTabs[safeIdx]?.getAttribute('data-shot');
+    const paths = getShotPaths(key);
+    if (!paths) return;
+    const target = window.innerWidth * (window.devicePixelRatio || 1) > 1200
+      ? paths.src
+      : paths.src.replace(/\.webp$/, '-1024.webp');
+    if (prefetchedShots.has(target)) return;
+    prefetchedShots.add(target);
+    const img = new Image();
+    img.src = target;
+  }
 
   function selectShot(index) {
     if (shotTabs.length === 0) return;
     const safeIdx = (index + shotTabs.length) % shotTabs.length;
     const tab = shotTabs[safeIdx];
     const key = tab?.getAttribute('data-shot');
-    const data = key ? SHOTS[key] : null;
-    if (!data || !shotImg || !shotCaption) return;
+    const paths = getShotPaths(key);
+    if (!paths || !shotImg || !shotCaption) return;
+    const { data, src, srcset } = paths;
+    const alreadyActive = activeShotIdx === safeIdx && shotImg.getAttribute('src') === src;
     activeShotIdx = safeIdx;
-    const folder = root.classList.contains('dark') ? 'dark' : 'light';
+    if (alreadyActive) return;
+
     shotTabs.forEach((t, i) => t.setAttribute('aria-selected', String(i === safeIdx)));
-    shotImg.src = `assets/screenshots/${folder}/${data.file}`;
+    shotImg.srcset = srcset;
+    shotImg.src = src;
     shotImg.alt = data.alt;
     shotCaption.innerHTML = `<strong>${data.title}</strong> — ${data.desc}`;
     if (shotCounter) shotCounter.textContent = `${safeIdx + 1} / ${shotTabs.length}`;
@@ -106,6 +138,8 @@
 
   shotTabs.forEach((tab, idx) => {
     tab.addEventListener('click', () => selectShot(idx));
+    tab.addEventListener('pointerenter', () => prefetchShot(idx), { passive: true });
+    tab.addEventListener('focus', () => prefetchShot(idx), { passive: true });
   });
   shotPrev?.addEventListener('click', () => selectShot(activeShotIdx - 1));
   shotNext?.addEventListener('click', () => selectShot(activeShotIdx + 1));

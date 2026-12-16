@@ -59,13 +59,11 @@
       })();
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-    />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="preload" href="assets/fonts/inter-v21-latin-regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/inter-v21-latin-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/inter-v21-latin-700.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Minified from styles.css to avoid a render-blocking CSS roundtrip -->
+    <style>@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/inter-v21-latin-regular.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/inter-v21-latin-500.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/inter-v21-latin-600.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/inter-v21-latin-700.woff2") format("woff2")}:root{--background:0 0% 98.5%;--foreground:220 12% 9%;--card:0 0% 100%;--card-foreground:220 12% 9%;--primary:220 12% 10%;--primary-foreground:0 0% 99%;--secondary:220 8% 95%;--secondary-foreground:220 10% 22%;--muted-foreground:220 8% 35%;--accent:220 8% 93%;--border:220 9% 89%;--ring:220 12% 20%;--radius:0.625rem;--rose:350 75% 54%}.dark{--background:220 10% 5.5%;--foreground:220 10% 95%;--card:220 9% 8.5%;--card-foreground:220 10% 95%;--primary:220 10% 94%;--primary-foreground:220 12% 8%;--secondary:220 8% 13%;--secondary-foreground:220 10% 88%;--muted-foreground:220 8% 69%;--accent:220 8% 15%;--border:220 8% 17%;--ring:220 10% 82%}*,*::before,*::after{box-sizing:border-box;border-color:hsl(var(--border))}html{scroll-behavior:smooth;font-family:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}body{margin:0;background-color:hsl(var(--background));color:hsl(var(--foreground));line-height:1.65;overflow-x:hidden}h1,h2,h3{margin:0;letter-spacing:-0.03em;line-height:1.15}p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}code,kbd,.mono{font-family:Consolas,ui-monospace,"SF Mono",SFMono-Regular,Menlo,Monaco,monospace;letter-spacing:0}:focus-visible{outline:1.5px solid hsl(var(--ring));outline-offset:2px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}.container{width:100%;max-width:1060px;margin:0 auto;padding:0 1.5rem}.brand-mark,.brand-wordmark{display:block;object-fit:contain;mix-blend-mode:multiply}.dark .brand-mark,.dark .brand-wordmark{filter:invert(1);mix-blend-mode:screen}.site-header{position:sticky;top:0;z-index:40;border-bottom:1px solid hsl(var(--border));background:hsl(var(--background) / 0.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}.header-inner{height:3.75rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand-link{display:inline-flex;align-items:center;gap:0.5rem;flex-shrink:0}.brand-mark{width:1.75rem;height:1.75rem}.brand-wordmark{height:1.1rem;width:auto}.nav-links{display:none;align-items:center;gap:0.25rem}.nav-links a{padding:0.4rem 0.7rem;border-radius:var(--radius);font-size:0.84rem;font-weight:500;color:hsl(var(--muted-foreground));transition:color 140ms,background-color 140ms}.nav-links a:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}.header-actions{display:flex;align-items:center;gap:0.45rem;flex-shrink:0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.45rem;border-radius:var(--radius);font-size:0.84rem;font-weight:500;padding:0.48rem 0.9rem;border:1px solid transparent;transition:background-color 140ms,border-color 140ms,opacity 140ms;white-space:nowrap}.btn-primary{background:hsl(var(--primary));color:hsl(var(--primary-foreground))}.btn-primary:hover{opacity:0.88}.btn-outline{background:hsl(var(--card));border-color:hsl(var(--border));color:hsl(var(--foreground))}.btn-outline:hover{background:hsl(var(--accent))}.btn-ghost{background:transparent;color:hsl(var(--muted-foreground))}.btn-ghost:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}.btn-icon{width:2.1rem;height:2.1rem;padding:0}.btn-sm{padding:0.3rem 0.65rem;font-size:0.78rem}.btn-lg{padding:0.68rem 1.2rem;font-size:0.9rem}.card{background:hsl(var(--card));color:hsl(var(--card-foreground));border:1px solid hsl(var(--border));border-radius:0.9rem}.badge{display:inline-flex;align-items:center;gap:0.4rem;border-radius:999px;padding:0.22rem 0.68rem;font-size:0.72rem;font-weight:500;border:1px solid hsl(var(--border));background:hsl(var(--secondary));color:hsl(var(--muted-foreground))}.heart-icon{color:hsl(var(--rose))}.hero{padding:4.75rem 0 4.5rem}.hero-center{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.15rem;max-width:46rem}.hero-title{font-size:clamp(2.25rem,5vw,3.5rem);font-weight:700;letter-spacing:-0.04em}.hero-title span{color:hsl(var(--muted-foreground));font-weight:500}.hero-lead{font-size:1.025rem;color:hsl(var(--muted-foreground));max-width:52ch}.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:0.65rem;padding-top:0.25rem}.hero-submeta{font-size:0.82rem;color:hsl(var(--muted-foreground))}.showcase-wrap{margin-top:3rem;display:flex;flex-direction:column;align-items:center;gap:1rem}.showcase-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:0.3rem;padding:0.4rem;border-radius:1rem;border:1px solid hsl(var(--border));background:hsl(var(--card))}.shot-tab{border:0;background:transparent;padding:0.3rem 0.72rem;border-radius:999px;font-size:0.76rem;font-weight:500;color:hsl(var(--muted-foreground));transition:background-color 140ms,color 140ms}.shot-tab[aria-selected="true"]{background:hsl(var(--primary));color:hsl(var(--primary-foreground))}.shot-frame{margin:0;width:100%;overflow:hidden;box-shadow:0 24px 60px -36px rgba(0,0,0,0.28)}.shot-frame img{display:block;width:100%;height:auto;aspect-ratio:1360 / 840;object-fit:cover;object-position:top center}.shot-caption-bar{padding:0.85rem 1.25rem;border-top:1px solid hsl(var(--border));display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem}.shot-caption-text{font-size:0.82rem;color:hsl(var(--muted-foreground))}.shot-caption-text strong{color:hsl(var(--foreground))}.shot-nav{display:inline-flex;align-items:center;gap:0.45rem;flex-shrink:0}.section{padding:4.5rem 0;border-top:1px solid hsl(var(--border))}.section-alt{background:hsl(var(--secondary) / 0.35)}.section-head{display:flex;flex-direction:column;gap:0.45rem;max-width:54ch;margin-bottom:2rem}.section-head h2{font-size:clamp(1.5rem,2.8vw,2rem);font-weight:700}.section-head p{color:hsl(var(--muted-foreground));font-size:0.95rem}.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0.875rem}.feature-card{padding:1.35rem;display:flex;flex-direction:column;gap:0.5rem;transition:border-color 140ms}.feature-card:hover{border-color:hsl(var(--foreground) / 0.25)}.feature-kicker{font-family:Consolas,ui-monospace,monospace;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:hsl(var(--muted-foreground))}.feature-card h3{font-size:1rem;font-weight:600}.feature-card p{font-size:0.85rem;color:hsl(var(--muted-foreground))}.mini-strip{margin-top:1rem;padding:1.25rem 1.35rem;display:flex;flex-direction:column;gap:0.85rem}.mini-strip-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0.5rem;font-size:0.9rem}.mini-strip-head span{font-size:0.8rem;color:hsl(var(--muted-foreground))}.pill-cloud{display:flex;flex-wrap:wrap;gap:0.45rem}.pill-cloud span{padding:0.3rem 0.7rem;border-radius:999px;border:1px solid hsl(var(--border));background:hsl(var(--background));font-size:0.78rem;color:hsl(var(--secondary-foreground))}.download-stack{display:flex;flex-direction:column;gap:1rem}.download-panel{gap:1.15rem}.download-hero-row{width:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:1.25rem}.download-primary{display:flex;flex-direction:column;align-items:flex-start;gap:0.65rem;max-width:36rem}.download-cta-col{display:flex;flex-direction:column;align-items:flex-start;gap:0.45rem;flex-shrink:0}.panel-card{min-width:0;max-width:100%;padding:1.65rem;display:flex;flex-direction:column;align-items:flex-start;gap:0.85rem}.muted-copy{font-size:0.9rem;color:hsl(var(--muted-foreground))}.muted-small{font-size:0.84rem;color:hsl(var(--muted-foreground))}.action-row{display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;margin-top:0.25rem}.checksum-bar{width:100%;min-width:0;max-width:100%;display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0.85rem;border-radius:var(--radius);border:1px solid hsl(var(--border));background:hsl(var(--secondary) / 0.55)}.checksum-label{font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:hsl(var(--muted-foreground));flex-shrink:0}.copy-btn{background:hsl(var(--card));border:1px solid hsl(var(--border));border-radius:0.35rem;padding:0.15rem 0.55rem;font-size:0.72rem;font-weight:500;color:hsl(var(--muted-foreground));flex-shrink:0;transition:background-color 140ms,color 140ms,border-color 140ms}.copy-btn:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}.checksum-value{flex:1 1 auto;min-width:0;font-size:0.76rem;line-height:1.4;color:hsl(var(--foreground));white-space:nowrap;overflow-x:auto;scrollbar-width:none;user-select:all}.checksum-value::-webkit-scrollbar{display:none}.install-callout{width:100%;display:flex;align-items:flex-start;gap:0.65rem;padding:0.75rem 0.95rem;border-radius:var(--radius);background:hsl(var(--secondary) / 0.38)}.install-callout-icon{flex-shrink:0;margin-top:0.18rem;color:hsl(var(--muted-foreground))}.install-note{line-height:1.65}.install-note strong{color:hsl(var(--foreground))}.ui-flow{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0.3rem;vertical-align:middle}.ui-chip{display:inline-block;padding:0.02rem 0.42rem;border-radius:0.35rem;border:1px solid hsl(var(--border));background:hsl(var(--card));color:hsl(var(--foreground));font-size:0.73rem;font-weight:500;line-height:1.45;white-space:nowrap}.storage-note{margin-top:auto;padding-top:0.85rem;border-top:1px solid hsl(var(--border));font-size:0.8rem;color:hsl(var(--muted-foreground));width:100%}.storage-note strong{color:hsl(var(--foreground))}.support-panel{align-items:center;text-align:center}.support-copy{display:flex;flex-direction:column;align-items:center;gap:0.65rem}.support-panel .action-row{justify-content:center}.qr-frame{background:#ffffff;border:1px solid hsl(var(--border));border-radius:0.85rem;padding:0.6rem;flex-shrink:0}.qr-frame img{display:block;width:9.75rem;height:9.75rem;object-fit:contain;border-radius:0.4rem}.text-link{text-decoration:underline;text-underline-offset:3px}.text-link:hover{color:hsl(var(--foreground))}kbd{background:hsl(var(--secondary));border:1px solid hsl(var(--border));border-radius:0.35rem;padding:0.1rem 0.4rem;font-size:0.74rem;white-space:nowrap}.faq-list{display:grid;gap:0.65rem;max-width:740px}.faq-trigger{width:100%;background:transparent;border:0;padding:1rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;text-align:left;font-weight:500;font-size:0.92rem}.faq-answer{padding:0 1.2rem 1rem;font-size:0.85rem;color:hsl(var(--muted-foreground))}.faq-answer[hidden]{display:none}.site-footer{border-top:1px solid hsl(var(--border));padding:2rem 0;font-size:0.8rem;color:hsl(var(--muted-foreground))}.footer-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}.footer-links{display:flex;flex-wrap:wrap;gap:0.65rem 1rem}.footer-links a:hover,.link-btn:hover{color:hsl(var(--foreground))}.link-btn{background:none;border:0;padding:0}.modal-backdrop{position:fixed;inset:0;z-index:60;background:rgba(10,11,14,0.55);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:1rem}.modal-backdrop[hidden]{display:none}.modal-dialog{width:100%;max-width:23rem;max-height:calc(100dvh - 2rem);overflow-y:auto;padding:1.5rem;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:1rem}.modal-dialog-wide{max-width:35rem;align-items:flex-start;text-align:left;gap:0.9rem}.modal-dialog-wide .checksum-value{font-size:0.7rem}.install-steps{margin:0;padding-left:1.15rem;display:flex;flex-direction:column;gap:0.55rem;line-height:1.55}.install-steps strong{color:hsl(var(--foreground))}.modal-footer-row{width:100%;display:flex;justify-content:flex-end;padding-top:0.15rem}.modal-close{position:absolute;top:0.75rem;right:0.75rem}.mobile-toggle{display:inline-flex}.mobile-menu{border-top:1px solid hsl(var(--border));padding:0.75rem 1.5rem 1rem;display:flex;flex-direction:column;gap:0.3rem;background:hsl(var(--card))}.mobile-menu[hidden]{display:none}.mobile-menu a{padding:0.45rem 0.6rem;border-radius:0.45rem;font-size:0.88rem;color:hsl(var(--muted-foreground))}.mobile-menu a:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}@media (max-width:639px){.site-header{background:hsl(var(--background) / 0.96);backdrop-filter:none;-webkit-backdrop-filter:none}.header-desktop-only{display:none}.container{padding:0 1rem}.hero{padding:3rem 0 3.25rem}.section{padding:3rem 0}.panel-card{padding:1.25rem}#theme-label{display:none}#theme-toggle{width:2.1rem;height:2.1rem;padding:0}.hero-cta,.hero-cta .btn,.download-cta-col,.download-cta-col .btn,.support-panel .action-row .btn{width:100%}.download-cta-col{align-items:center;text-align:center}.shot-caption-bar{padding:0.85rem 1rem}.shot-nav{width:100%;justify-content:space-between}.checksum-bar{flex-wrap:wrap;gap:0.45rem 0.65rem}.checksum-value{order:3;flex-basis:100%}.copy-btn{margin-left:auto}}@media (min-width:640px){.header-desktop-only{display:inline-flex}}@media (min-width:820px){.download-hero-row{flex-direction:row;align-items:center}.download-cta-col{align-items:flex-end}.support-panel{flex-direction:row;text-align:left}.support-copy{align-items:flex-start}.support-panel .action-row{justify-content:flex-start}}@media (min-width:960px){.nav-links{display:flex}.mobile-toggle{display:none}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feature-card,.btn,.shot-tab{transition:none}}</style>
 
     <!-- Structured Data (Schema.org JSON-LD) -->
     <script type="application/ld+json">
@@ -102,18 +100,18 @@
             "fileSize": "88.5MB",
             "downloadUrl": "https://github.com/shayansaha85/prodwok-site/releases/download/v1.0.0/prodwok-setup.exe",
             "screenshot": [
-              "https://prodwok.com/assets/screenshots/light/dashboard.png",
-              "https://prodwok.com/assets/screenshots/light/todo.png",
-              "https://prodwok.com/assets/screenshots/light/pomodoro.png",
-              "https://prodwok.com/assets/screenshots/light/kanban.png",
-              "https://prodwok.com/assets/screenshots/light/calendar.png",
-              "https://prodwok.com/assets/screenshots/light/habits.png",
-              "https://prodwok.com/assets/screenshots/light/countdowns.png",
-              "https://prodwok.com/assets/screenshots/light/expenses.png",
-              "https://prodwok.com/assets/screenshots/light/journal.png",
-              "https://prodwok.com/assets/screenshots/light/notes.png",
-              "https://prodwok.com/assets/screenshots/light/meeting-notes.png",
-              "https://prodwok.com/assets/screenshots/light/read-later.png"
+              "https://prodwok.com/assets/screenshots/light/dashboard.webp",
+              "https://prodwok.com/assets/screenshots/light/todo.webp",
+              "https://prodwok.com/assets/screenshots/light/pomodoro.webp",
+              "https://prodwok.com/assets/screenshots/light/kanban.webp",
+              "https://prodwok.com/assets/screenshots/light/calendar.webp",
+              "https://prodwok.com/assets/screenshots/light/habits.webp",
+              "https://prodwok.com/assets/screenshots/light/countdowns.webp",
+              "https://prodwok.com/assets/screenshots/light/expenses.webp",
+              "https://prodwok.com/assets/screenshots/light/journal.webp",
+              "https://prodwok.com/assets/screenshots/light/notes.webp",
+              "https://prodwok.com/assets/screenshots/light/meeting-notes.webp",
+              "https://prodwok.com/assets/screenshots/light/read-later.webp"
             ],
             "description": "All-in-one offline Windows productivity app featuring Dashboard, To-Do List, Pomodoro timer with ambient sound, Kanban boards, Calendar, Habits, Countdowns, Expenses with PDF statements, Daily Journal, Rich Notes with underline & tables, Whiteboard, and 11 Mini Tools.",
             "offers": {
@@ -180,8 +178,8 @@
     <header class="site-header">
       <div class="container header-inner">
         <a href="#top" class="brand-link" aria-label="prodwok home">
-          <img src="assets/logo.png" alt="prodwok icon" width="28" height="28" class="brand-mark" />
-          <img src="assets/wordmark.png" alt="prodwok" width="76" height="18" class="brand-wordmark" />
+          <img src="assets/logo-mark.webp" alt="prodwok icon" width="28" height="28" class="brand-mark" decoding="async" />
+          <img src="assets/wordmark.webp" alt="prodwok" width="76" height="18" class="brand-wordmark" decoding="async" />
         </a>
 
         <nav class="nav-links" aria-label="Primary navigation">
@@ -312,11 +310,22 @@
           <figure class="card shot-frame">
             <img
               id="active-screenshot"
-              src="assets/screenshots/light/dashboard.png"
+              src="assets/screenshots/light/dashboard.webp"
+              srcset="assets/screenshots/light/dashboard-1024.webp 1024w, assets/screenshots/light/dashboard.webp 2040w"
+              sizes="(max-width: 639px) calc(100vw - 2rem), (max-width: 1060px) calc(100vw - 3rem), 1012px"
               alt="prodwok Dashboard showing active Pomodoro timer, today's tasks, upcoming deadlines, and 7-day productivity chart"
               width="2040"
               height="1260"
+              fetchpriority="high"
+              decoding="sync"
             />
+            <script>
+              if (document.documentElement.classList.contains('dark')) {
+                var s = document.getElementById('active-screenshot');
+                s.srcset = 'assets/screenshots/dark/dashboard-1024.webp 1024w, assets/screenshots/dark/dashboard.webp 2040w';
+                s.src = 'assets/screenshots/dark/dashboard.webp';
+              }
+            </script>
             <figcaption class="shot-caption-bar">
               <div id="active-caption" class="shot-caption-text">
                 <strong>Dashboard</strong> — Live Pomodoro timer, today’s tasks, upcoming deadlines, 7-day analytics, and daily habits at a glance.
@@ -450,11 +459,12 @@
           <div id="support" class="card panel-card support-panel">
             <div class="qr-frame">
               <img
-                src="assets/support-qr.jpg"
+                src="assets/support-qr.webp"
                 alt="Scan QR code with Google Pay or UPI to support the developer"
                 width="156"
                 height="156"
                 loading="lazy"
+                decoding="async"
               />
             </div>
             <div class="support-copy">
@@ -547,7 +557,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div style="display: flex; align-items: center; gap: 0.6rem;">
-          <img src="assets/logo.png" alt="prodwok icon" width="20" height="20" class="brand-mark" style="width: 20px; height: 20px;" />
+          <img src="assets/logo-mark.webp" alt="prodwok icon" width="20" height="20" class="brand-mark" style="width: 20px; height: 20px;" loading="lazy" decoding="async" />
           <span><strong>prodwok</strong> · Offline Windows productivity app</span>
         </div>
         <div class="footer-links">
@@ -583,11 +593,13 @@
         <h3 id="support-modal-title" style="font-size: 1.05rem; font-weight: 600;">Support the Developer</h3>
         <div class="qr-frame">
           <img
-            src="assets/support-qr.jpg"
+            src="assets/support-qr.webp"
             alt="Scan QR code with Google Pay or UPI to support the developer"
             width="216"
             height="216"
             style="width: 13.5rem; height: 13.5rem;"
+            loading="lazy"
+            decoding="async"
           />
         </div>
         <div style="display: flex; flex-direction: column; gap: 0.4rem;">
