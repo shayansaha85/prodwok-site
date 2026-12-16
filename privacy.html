@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — prodwok</title>
+    <meta
+      name="description"
+      content="Privacy Policy for prodwok — the offline-first productivity desktop app and www.prodwok.com."
+    />
+    <meta name="author" content="Shayan Saha" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.prodwok.com/privacy.html" />
+
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0e10" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link rel="apple-touch-icon" href="assets/logo.png" />
+
+    <!-- Prevent theme flash before CSS paints -->
+    <script>
+      (function () {
+        var t = localStorage.getItem('prodwok-website-theme') || 'system';
+        var d = t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (d) document.documentElement.classList.add('dark');
+      })();
+    </script>
+
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .policy-main {
+        padding: 3.5rem 0 4.5rem;
+      }
+      .policy-wrap {
+        max-width: 780px;
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+      }
+      .policy-header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+      .policy-header h1 {
+        font-size: clamp(1.85rem, 3.6vw, 2.5rem);
+        font-weight: 700;
+        letter-spacing: -0.035em;
+      }
+      .policy-card {
+        padding: 1.75rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .policy-section {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .policy-section + .policy-section {
+        padding-top: 1.25rem;
+        border-top: 1px solid hsl(var(--border));
+      }
+      .policy-section h2 {
+        font-size: 1.05rem;
+        font-weight: 600;
+        letter-spacing: -0.015em;
+      }
+      .policy-section p,
+      .policy-section li {
+        font-size: 0.9rem;
+        color: hsl(var(--muted-foreground));
+        line-height: 1.7;
+      }
+      .policy-section strong {
+        color: hsl(var(--foreground));
+      }
+      .policy-section ul {
+        margin: 0.25rem 0 0;
+        padding-left: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+      }
+      @media (max-width: 639px) {
+        .policy-main {
+          padding: 2.25rem 0 3rem;
+        }
+        .policy-card {
+          padding: 1.25rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="sr-only" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-link" aria-label="prodwok home">
+          <img src="assets/logo-mark.webp" alt="prodwok icon" width="28" height="28" class="brand-mark" decoding="async" />
+          <img src="assets/wordmark.webp" alt="prodwok" width="76" height="18" class="brand-wordmark" decoding="async" />
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html#screenshots">Screenshots</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#download">Download</a>
+          <a href="index.html#support">Support</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="theme-toggle"
+            type="button"
+            class="btn btn-outline"
+            aria-label="Theme: system. Click to switch."
+            title="Switch theme (Light / Dark / System)"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span id="theme-label">System</span>
+          </button>
+
+          <a href="index.html#download" class="btn btn-primary">Back to Home</a>
+
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="btn btn-outline btn-icon mobile-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <a href="index.html">Home</a>
+        <a href="index.html#screenshots">Screenshots</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#download">Download</a>
+        <a href="index.html#support">Support Developer</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </header>
+
+    <main id="main-content" class="policy-main">
+      <div class="container policy-wrap">
+        <div class="policy-header">
+          <span class="badge">Effective Date: December 16, 2026</span>
+          <h1>Privacy Policy</h1>
+          <p class="muted-copy">
+            <strong>prodwok</strong> is built as an offline-first, local-first productivity app. Your tasks,
+            notes, finances, and personal workspace stay on your own device — never on our servers.
+          </p>
+        </div>
+
+        <article class="card policy-card">
+          <section class="policy-section">
+            <h2>1. Information We Do Not Collect</h2>
+            <p>
+              prodwok does <strong>not</strong> require an account, login, or internet connection to run, and we
+              do <strong>not</strong> collect, transmit, rent, or sell any personal data. Specifically, the
+              desktop app has:
+            </p>
+            <ul>
+              <li>No user registration, email tracking, or profile accounts</li>
+              <li>No analytics, usage telemetry, keystroke logging, or crash-reporting trackers</li>
+              <li>No cloud sync servers or third-party advertising SDKs</li>
+            </ul>
+          </section>
+
+          <section class="policy-section">
+            <h2>2. Local Data Storage on Your Device</h2>
+            <p>
+              Everything you create in prodwok — including To-Do tasks, Pomodoro focus sessions, Kanban boards,
+              calendar plans, habits, countdowns, expense records, journal entries, notes, meeting notes,
+              whiteboard drawings, saved bookmarks, and app settings — is stored exclusively on your device:
+            </p>
+            <ul>
+              <li>
+                <strong>Folder workspace (default):</strong> Stored as a local JSON file at
+                <code class="mono">Documents\.prodwok\prodwok-data.json</code> (or any custom folder you pick),
+                with only the chosen folder path saved in <code class="mono">~/.prodwok-workspace.json</code>.
+              </li>
+              <li>
+                <strong>Local IndexedDB mode:</strong> Stored inside the app’s local IndexedDB database on your
+                computer if you choose browser-style local storage.
+              </li>
+              <li>
+                <strong>Manual exports:</strong> JSON backups, Markdown notes, and PDF expense statements are
+                created only when you explicitly export them.
+              </li>
+            </ul>
+          </section>
+
+          <section class="policy-section">
+            <h2>3. Optional Network Requests &amp; External Links</h2>
+            <p>
+              While prodwok operates 100% offline, a few optional user-initiated features interact with external
+              services when your device is online:
+            </p>
+            <ul>
+              <li>
+                <strong>Read Later website icons:</strong> When you view bookmarks saved in the Read Later
+                module, the app may request the website’s favicon icon using Google’s favicon lookup
+                (<code class="mono">google.com/s2/favicons</code>) for the domain you saved. No tasks, notes, or
+                personal details are shared.
+              </li>
+              <li>
+                <strong>External links &amp; voluntary support:</strong> Clicking a saved bookmark or choosing
+                <em>Support via Razorpay</em> opens your system web browser outside the app. Any voluntary
+                payment is processed directly by Razorpay under Razorpay’s own privacy policy; prodwok never
+                receives or stores your card, UPI, or banking information.
+              </li>
+            </ul>
+          </section>
+
+          <section class="policy-section">
+            <h2>4. This Website (www.prodwok.com)</h2>
+            <p>
+              This website does not use advertising cookies or third-party analytics trackers. It only saves your
+              selected display theme (<code class="mono">light</code>, <code class="mono">dark</code>, or
+              <code class="mono">system</code>) in your browser’s <code class="mono">localStorage</code>
+              (<code class="mono">prodwok-website-theme</code>). Static hosting and installer downloads are served
+              through GitHub Pages and GitHub Releases, which may process standard HTTP server logs (such as IP
+              address and user agent) under GitHub’s privacy statement.
+            </p>
+          </section>
+
+          <section class="policy-section">
+            <h2>5. Children’s Privacy</h2>
+            <p>
+              Because prodwok collects no personal information and creates no user accounts, we do not knowingly
+              collect personal data from children under 13 (or the minimum age required in your region).
+            </p>
+          </section>
+
+          <section class="policy-section">
+            <h2>6. Your Control &amp; Data Deletion</h2>
+            <p>
+              You own 100% of your data. At any time you can export a full JSON backup from Settings, switch or
+              reset your workspace folder, or permanently delete all local data by removing the
+              <code class="mono">Documents\.prodwok</code> folder (and <code class="mono">~/.prodwok-workspace.json</code>)
+              and uninstalling the app.
+            </p>
+          </section>
+
+          <section class="policy-section">
+            <h2>7. Changes &amp; Contact</h2>
+            <p>
+              If this Privacy Policy is updated, the revised version and new effective date will be posted on
+              this page. For any privacy questions, contact developer <strong>Shayan Saha</strong> at
+              <a href="mailto:prodwok.support@gmail.com" class="text-link">prodwok.support@gmail.com</a>.
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div style="display: flex; align-items: center; gap: 0.6rem;">
+          <img src="assets/logo-mark.webp" alt="prodwok icon" width="20" height="20" class="brand-mark" style="width: 20px; height: 20px;" loading="lazy" decoding="async" />
+          <span><strong>prodwok</strong> · Offline productivity app</span>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#screenshots">Screenshots</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#download">Download</a>
+          <a href="mailto:prodwok.support@gmail.com">prodwok.support@gmail.com</a>
+          <a href="https://instagram.com/getprodwok" target="_blank" rel="noopener noreferrer">Instagram (@getprodwok)</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
