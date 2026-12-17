@@ -4,9 +4,26 @@ Chronological record of changes from the initial release (`v1.0.0`) onward.
 
 ---
 
+## 2026-12-18
+
+### Screenshot Carousel & Visual Polish (`8dafd4e`)
+- **Replaced tab bar with auto-advancing carousel:** Removed `.showcase-tabs` above `#active-screenshot` and wrapped the preview in `.shot-stage` with floating Prev/Next arrows, clickable `#shot-dots` indicators (with balanced spacing above `.shot-caption-bar`), and mobile touch swipe support (`index.html`, `styles.css`, `app.js`).
+- **Animations & smart playback:** Added 300ms directional slide-and-fade animations (`shot-enter-next` / `shot-enter-prev`), 4-second auto-advance with next-slide prefetching, and automatic pause on hover, keyboard focus, hidden tabs, or `prefers-reduced-motion: reduce`.
+
+### Microsoft Store Launch, macOS & Linux Downloads (`86091da`)
+- **Microsoft Store spotlight & direct links:** Added the `.ms-store-banner` section with a Windows 11 Microsoft Store preview graphic and pointed all Store buttons to `https://apps.microsoft.com/detail/9n223k13sdw4?hl=en-US&gl=IN`.
+- **Redesigned Hero & 3-OS Download Grid:** Simplified the Hero CTAs (`Download prodwok`, `Microsoft Store`, `Support Developer` + `Windows` / `macOS` / `Linux` platform chips), pointed navbar `Download` to `#download`, and organized downloads into 3 equal-height OS cards (`#download-windows`, `#download-macos`, `#download-linux`) with `Download for Windows` (`prodwok-setup.exe`) + Store link below and a compact local-storage / SHA-256 card.
+- **macOS & Linux Install Modal (`#unix-download-modal`):** Added platform-specific Terminal & background service guides (`bash install-service.sh`, `launchctl`, `sudo systemctl start prodwok`, `bash start-prodwok.sh`) with one-click `Copy` buttons (`index.html`, `styles.css`, `app.js`).
+
+---
+
 ## 2026-12-16
 
-### Performance Optimization & Asset Cleanup
+### Privacy Policy & Custom 404 Page (`9e36184`, `0d53ae9`)
+- **Privacy Policy (`9e36184`):** Added `privacy.html` covering zero telemetry/accounts, local storage (`Documents\.prodwok\prodwok-data.json` and IndexedDB), optional Read Later favicons (`google.com/s2/favicons`), external Razorpay links, and website theme `localStorage`, and linked it in `index.html` footer and `sitemap.xml`.
+- **404 Page (`0d53ae9`):** Added `404.html` matching the site's light/dark theme with inlined CSS and a conditional `<base href="/">` script so both HTTP/HTTPS nested 404 URLs and local `file://` previews load assets properly.
+
+### Performance Optimization & Asset Cleanup (`7186981`)
 - **Converted & resized UI images to WebP:**
   - Replaced rendered header/footer mark (`logo.png`, `84.6 KB`) with `assets/logo-mark.webp` (`64×64`, `1.2 KB`).
   - Replaced rendered header wordmark (`wordmark.png`, `183.8 KB`) with `assets/wordmark.webp` (`228×54`, `4.9 KB`).
