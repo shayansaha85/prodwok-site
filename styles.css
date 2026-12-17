@@ -1031,3 +1031,301 @@ kbd {
     transition: none;
   }
 }
+
+/* Microsoft Store spotlight & multi-platform download cards */
+.ms-store-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  border-color: rgba(0, 120, 212, 0.32);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(0, 120, 212, 0.16), transparent 55%),
+    radial-gradient(circle at 12% 90%, rgba(56, 189, 248, 0.08), transparent 50%),
+    hsl(var(--card));
+}
+
+.ms-store-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.ms-store-badge {
+  border-color: rgba(0, 120, 212, 0.32);
+  background: rgba(0, 120, 212, 0.1);
+  color: #0078d4;
+}
+
+.dark .ms-store-badge {
+  color: #60b4ff;
+}
+
+.btn-ms {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.dark .btn-ms {
+  background: #0078d4;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.btn-ms:hover {
+  opacity: 0.9;
+}
+
+.ms-store-visual {
+  width: 100%;
+  border-radius: 0.85rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--background));
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: 0 20px 44px -26px rgba(0, 120, 212, 0.35);
+}
+
+.ms-win-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.ms-win-dots {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+.ms-win-dots span {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: hsl(var(--border));
+}
+
+.ms-win-search {
+  flex: 1;
+  max-width: 13rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+  font-size: 0.7rem;
+  color: hsl(var(--muted-foreground));
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.ms-win-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.65rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+}
+
+.ms-win-app {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.ms-win-icon {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 0.55rem;
+  background: #ffffff;
+  border: 1px solid hsl(var(--border));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ms-win-icon img {
+  width: 1.65rem;
+  height: 1.65rem;
+  object-fit: contain;
+}
+
+.ms-win-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ms-win-meta strong {
+  font-size: 0.86rem;
+  line-height: 1.2;
+}
+
+.ms-win-meta span {
+  font-size: 0.7rem;
+  color: hsl(var(--muted-foreground));
+}
+
+.ms-get-pill {
+  padding: 0.28rem 0.85rem;
+  border-radius: 0.4rem;
+  background: #0078d4;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.os-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.os-card {
+  justify-content: space-between;
+  padding: 1.45rem;
+}
+
+.os-card-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.os-card-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.os-card-icon {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.55rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--secondary));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.os-card-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
+
+.os-card-actions .btn {
+  width: 100%;
+}
+
+.os-card-sub {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: hsl(var(--muted-foreground));
+}
+
+.hero-platforms {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  color: hsl(var(--muted-foreground));
+}
+
+.platform-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+  color: hsl(var(--foreground));
+  font-size: 0.75rem;
+  font-weight: 500;
+  transition: background-color 140ms, border-color 140ms;
+}
+
+.platform-chip:hover {
+  background: hsl(var(--accent));
+}
+
+.storage-verify-card {
+  padding: 1.1rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cmd-box {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-top: 0.4rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--secondary) / 0.65);
+}
+
+.cmd-box code {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: hsl(var(--foreground));
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+@media (min-width: 820px) {
+  .ms-store-banner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .ms-store-copy {
+    flex: 1.15;
+  }
+
+  .ms-store-visual {
+    flex: 0.95;
+    max-width: 380px;
+  }
+}
+
+@media (min-width: 900px) {
+  .os-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

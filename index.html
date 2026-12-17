@@ -63,7 +63,7 @@
     <link rel="preload" href="assets/fonts/inter-v21-latin-500.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/fonts/inter-v21-latin-700.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Minified from styles.css to avoid a render-blocking CSS roundtrip -->
-    <style>@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/inter-v21-latin-regular.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/inter-v21-latin-500.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/inter-v21-latin-600.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/inter-v21-latin-700.woff2") format("woff2")}:root{--background:0 0% 98.5%;--foreground:220 12% 9%;--card:0 0% 100%;--card-foreground:220 12% 9%;--primary:220 12% 10%;--primary-foreground:0 0% 99%;--secondary:220 8% 95%;--secondary-foreground:220 10% 22%;--muted-foreground:220 8% 35%;--accent:220 8% 93%;--border:220 9% 89%;--ring:220 12% 20%;--radius:0.625rem;--rose:350 75% 54%}.dark{--background:220 10% 5.5%;--foreground:220 10% 95%;--card:220 9% 8.5%;--card-foreground:220 10% 95%;--primary:220 10% 94%;--primary-foreground:220 12% 8%;--secondary:220 8% 13%;--secondary-foreground:220 10% 88%;--muted-foreground:220 8% 69%;--accent:220 8% 15%;--border:220 8% 17%;--ring:220 10% 82%}*,*::before,*::after{box-sizing:border-box;border-color:hsl(var(--border))}html{scroll-behavior:smooth;font-family:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}body{margin:0;background-color:hsl(var(--background));color:hsl(var(--foreground));line-height:1.65;overflow-x:hidden}h1,h2,h3{margin:0;letter-spacing:-0.03em;line-height:1.15}p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}code,kbd,.mono{font-family:Consolas,ui-monospace,"SF Mono",SFMono-Regular,Menlo,Monaco,monospace;letter-spacing:0}:focus-visible{outline:1.5px solid hsl(var(--ring));outline-offset:2px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}.container{width:100%;max-width:1060px;margin:0 auto;padding:0 1.5rem}.brand-mark,.brand-wordmark{display:block;object-fit:contain;mix-blend-mode:multiply}.dark .brand-mark,.dark .brand-wordmark{filter:invert(1);mix-blend-mode:screen}.site-header{position:sticky;top:0;z-index:40;border-bottom:1px solid hsl(var(--border));background:hsl(var(--background) / 0.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}.header-inner{height:3.75rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand-link{display:inline-flex;align-items:center;gap:0.5rem;flex-shrink:0}.brand-mark{width:1.75rem;height:1.75rem}.brand-wordmark{height:1.1rem;width:auto}.nav-links{display:none;align-items:center;gap:0.25rem}.nav-links a{padding:0.4rem 0.7rem;border-radius:var(--radius);font-size:0.84rem;font-weight:500;color:hsl(var(--muted-foreground));transition:color 140ms,background-color 140ms}.nav-links a:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}.header-actions{display:flex;align-items:center;gap:0.45rem;flex-shrink:0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.45rem;border-radius:var(--radius);font-size:0.84rem;font-weight:500;padding:0.48rem 0.9rem;border:1px solid transparent;transition:background-color 140ms,border-color 140ms,opacity 140ms;white-space:nowrap}.btn-primary{background:hsl(var(--primary));color:hsl(var(--primary-foreground))}.btn-primary:hover{opacity:0.88}.btn-outline{background:hsl(var(--card));border-color:hsl(var(--border));color:hsl(var(--foreground))}.btn-outline:hover{background:hsl(var(--accent))}.btn-ghost{background:transparent;color:hsl(var(--muted-foreground))}.btn-ghost:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}.btn-icon{width:2.1rem;height:2.1rem;padding:0}.btn-sm{padding:0.3rem 0.65rem;font-size:0.78rem}.btn-lg{padding:0.68rem 1.2rem;font-size:0.9rem}.card{background:hsl(var(--card));color:hsl(var(--card-foreground));border:1px solid hsl(var(--border));border-radius:0.9rem}.badge{display:inline-flex;align-items:center;gap:0.4rem;border-radius:999px;padding:0.22rem 0.68rem;font-size:0.72rem;font-weight:500;border:1px solid hsl(var(--border));background:hsl(var(--secondary));color:hsl(var(--muted-foreground))}.heart-icon{color:hsl(var(--rose))}.hero{padding:4.75rem 0 4.5rem}.hero-center{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.15rem;max-width:46rem}.hero-title{font-size:clamp(2.25rem,5vw,3.5rem);font-weight:700;letter-spacing:-0.04em}.hero-title span{color:hsl(var(--muted-foreground));font-weight:500}.hero-lead{font-size:1.025rem;color:hsl(var(--muted-foreground));max-width:52ch}.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:0.65rem;padding-top:0.25rem}.hero-submeta{font-size:0.82rem;color:hsl(var(--muted-foreground))}.showcase-wrap{margin-top:3rem;display:flex;flex-direction:column;align-items:center;gap:1rem}.showcase-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:0.3rem;padding:0.4rem;border-radius:1rem;border:1px solid hsl(var(--border));background:hsl(var(--card))}.shot-tab{border:0;background:transparent;padding:0.3rem 0.72rem;border-radius:999px;font-size:0.76rem;font-weight:500;color:hsl(var(--muted-foreground));transition:background-color 140ms,color 140ms}.shot-tab[aria-selected="true"]{background:hsl(var(--primary));color:hsl(var(--primary-foreground))}.shot-frame{margin:0;width:100%;overflow:hidden;box-shadow:0 24px 60px -36px rgba(0,0,0,0.28)}.shot-frame img{display:block;width:100%;height:auto;aspect-ratio:1360 / 840;object-fit:cover;object-position:top center}.shot-caption-bar{padding:0.85rem 1.25rem;border-top:1px solid hsl(var(--border));display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem}.shot-caption-text{font-size:0.82rem;color:hsl(var(--muted-foreground))}.shot-caption-text strong{color:hsl(var(--foreground))}.shot-nav{display:inline-flex;align-items:center;gap:0.45rem;flex-shrink:0}.section{padding:4.5rem 0;border-top:1px solid hsl(var(--border))}.section-alt{background:hsl(var(--secondary) / 0.35)}.section-head{display:flex;flex-direction:column;gap:0.45rem;max-width:54ch;margin-bottom:2rem}.section-head h2{font-size:clamp(1.5rem,2.8vw,2rem);font-weight:700}.section-head p{color:hsl(var(--muted-foreground));font-size:0.95rem}.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0.875rem}.feature-card{padding:1.35rem;display:flex;flex-direction:column;gap:0.5rem;transition:border-color 140ms}.feature-card:hover{border-color:hsl(var(--foreground) / 0.25)}.feature-kicker{font-family:Consolas,ui-monospace,monospace;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:hsl(var(--muted-foreground))}.feature-card h3{font-size:1rem;font-weight:600}.feature-card p{font-size:0.85rem;color:hsl(var(--muted-foreground))}.mini-strip{margin-top:1rem;padding:1.25rem 1.35rem;display:flex;flex-direction:column;gap:0.85rem}.mini-strip-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0.5rem;font-size:0.9rem}.mini-strip-head span{font-size:0.8rem;color:hsl(var(--muted-foreground))}.pill-cloud{display:flex;flex-wrap:wrap;gap:0.45rem}.pill-cloud span{padding:0.3rem 0.7rem;border-radius:999px;border:1px solid hsl(var(--border));background:hsl(var(--background));font-size:0.78rem;color:hsl(var(--secondary-foreground))}.download-stack{display:flex;flex-direction:column;gap:1rem}.download-panel{gap:1.15rem}.download-hero-row{width:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:1.25rem}.download-primary{display:flex;flex-direction:column;align-items:flex-start;gap:0.65rem;max-width:36rem}.download-cta-col{display:flex;flex-direction:column;align-items:flex-start;gap:0.45rem;flex-shrink:0}.panel-card{min-width:0;max-width:100%;padding:1.65rem;display:flex;flex-direction:column;align-items:flex-start;gap:0.85rem}.muted-copy{font-size:0.9rem;color:hsl(var(--muted-foreground))}.muted-small{font-size:0.84rem;color:hsl(var(--muted-foreground))}.action-row{display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;margin-top:0.25rem}.checksum-bar{width:100%;min-width:0;max-width:100%;display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0.85rem;border-radius:var(--radius);border:1px solid hsl(var(--border));background:hsl(var(--secondary) / 0.55)}.checksum-label{font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:hsl(var(--muted-foreground));flex-shrink:0}.copy-btn{background:hsl(var(--card));border:1px solid hsl(var(--border));border-radius:0.35rem;padding:0.15rem 0.55rem;font-size:0.72rem;font-weight:500;color:hsl(var(--muted-foreground));flex-shrink:0;transition:background-color 140ms,color 140ms,border-color 140ms}.copy-btn:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}.checksum-value{flex:1 1 auto;min-width:0;font-size:0.76rem;line-height:1.4;color:hsl(var(--foreground));white-space:nowrap;overflow-x:auto;scrollbar-width:none;user-select:all}.checksum-value::-webkit-scrollbar{display:none}.install-callout{width:100%;display:flex;align-items:flex-start;gap:0.65rem;padding:0.75rem 0.95rem;border-radius:var(--radius);background:hsl(var(--secondary) / 0.38)}.install-callout-icon{flex-shrink:0;margin-top:0.18rem;color:hsl(var(--muted-foreground))}.install-note{line-height:1.65}.install-note strong{color:hsl(var(--foreground))}.ui-flow{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0.3rem;vertical-align:middle}.ui-chip{display:inline-block;padding:0.02rem 0.42rem;border-radius:0.35rem;border:1px solid hsl(var(--border));background:hsl(var(--card));color:hsl(var(--foreground));font-size:0.73rem;font-weight:500;line-height:1.45;white-space:nowrap}.storage-note{margin-top:auto;padding-top:0.85rem;border-top:1px solid hsl(var(--border));font-size:0.8rem;color:hsl(var(--muted-foreground));width:100%}.storage-note strong{color:hsl(var(--foreground))}.support-panel{align-items:center;text-align:center}.support-copy{display:flex;flex-direction:column;align-items:center;gap:0.65rem}.support-panel .action-row{justify-content:center}.qr-frame{background:#ffffff;border:1px solid hsl(var(--border));border-radius:0.85rem;padding:0.6rem;flex-shrink:0}.qr-frame img{display:block;width:9.75rem;height:9.75rem;object-fit:contain;border-radius:0.4rem}.text-link{text-decoration:underline;text-underline-offset:3px}.text-link:hover{color:hsl(var(--foreground))}kbd{background:hsl(var(--secondary));border:1px solid hsl(var(--border));border-radius:0.35rem;padding:0.1rem 0.4rem;font-size:0.74rem;white-space:nowrap}.faq-list{display:grid;gap:0.65rem;max-width:740px}.faq-trigger{width:100%;background:transparent;border:0;padding:1rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;text-align:left;font-weight:500;font-size:0.92rem}.faq-answer{padding:0 1.2rem 1rem;font-size:0.85rem;color:hsl(var(--muted-foreground))}.faq-answer[hidden]{display:none}.site-footer{border-top:1px solid hsl(var(--border));padding:2rem 0;font-size:0.8rem;color:hsl(var(--muted-foreground))}.footer-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}.footer-links{display:flex;flex-wrap:wrap;gap:0.65rem 1rem}.footer-links a:hover,.link-btn:hover{color:hsl(var(--foreground))}.link-btn{background:none;border:0;padding:0}.modal-backdrop{position:fixed;inset:0;z-index:60;background:rgba(10,11,14,0.55);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:1rem}.modal-backdrop[hidden]{display:none}.modal-dialog{width:100%;max-width:23rem;max-height:calc(100dvh - 2rem);overflow-y:auto;padding:1.5rem;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:1rem}.modal-dialog-wide{max-width:35rem;align-items:flex-start;text-align:left;gap:0.9rem}.modal-dialog-wide .checksum-value{font-size:0.7rem}.install-steps{margin:0;padding-left:1.15rem;display:flex;flex-direction:column;gap:0.55rem;line-height:1.55}.install-steps strong{color:hsl(var(--foreground))}.modal-footer-row{width:100%;display:flex;justify-content:flex-end;padding-top:0.15rem}.modal-close{position:absolute;top:0.75rem;right:0.75rem}.mobile-toggle{display:inline-flex}.mobile-menu{border-top:1px solid hsl(var(--border));padding:0.75rem 1.5rem 1rem;display:flex;flex-direction:column;gap:0.3rem;background:hsl(var(--card))}.mobile-menu[hidden]{display:none}.mobile-menu a{padding:0.45rem 0.6rem;border-radius:0.45rem;font-size:0.88rem;color:hsl(var(--muted-foreground))}.mobile-menu a:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}@media (max-width:639px){.site-header{background:hsl(var(--background) / 0.96);backdrop-filter:none;-webkit-backdrop-filter:none}.header-desktop-only{display:none}.container{padding:0 1rem}.hero{padding:3rem 0 3.25rem}.section{padding:3rem 0}.panel-card{padding:1.25rem}#theme-label{display:none}#theme-toggle{width:2.1rem;height:2.1rem;padding:0}.hero-cta,.hero-cta .btn,.download-cta-col,.download-cta-col .btn,.support-panel .action-row .btn{width:100%}.download-cta-col{align-items:center;text-align:center}.shot-caption-bar{padding:0.85rem 1rem}.shot-nav{width:100%;justify-content:space-between}.checksum-bar{flex-wrap:wrap;gap:0.45rem 0.65rem}.checksum-value{order:3;flex-basis:100%}.copy-btn{margin-left:auto}}@media (min-width:640px){.header-desktop-only{display:inline-flex}}@media (min-width:820px){.download-hero-row{flex-direction:row;align-items:center}.download-cta-col{align-items:flex-end}.support-panel{flex-direction:row;text-align:left}.support-copy{align-items:flex-start}.support-panel .action-row{justify-content:flex-start}}@media (min-width:960px){.nav-links{display:flex}.mobile-toggle{display:none}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feature-card,.btn,.shot-tab{transition:none}}</style>
+    <style>@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/inter-v21-latin-regular.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/inter-v21-latin-500.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/inter-v21-latin-600.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/inter-v21-latin-700.woff2") format("woff2")}:root{--background:0 0% 98.5%;--foreground:220 12% 9%;--card:0 0% 100%;--card-foreground:220 12% 9%;--primary:220 12% 10%;--primary-foreground:0 0% 99%;--secondary:220 8% 95%;--secondary-foreground:220 10% 22%;--muted-foreground:220 8% 35%;--accent:220 8% 93%;--border:220 9% 89%;--ring:220 12% 20%;--radius:0.625rem;--rose:350 75% 54%}.dark{--background:220 10% 5.5%;--foreground:220 10% 95%;--card:220 9% 8.5%;--card-foreground:220 10% 95%;--primary:220 10% 94%;--primary-foreground:220 12% 8%;--secondary:220 8% 13%;--secondary-foreground:220 10% 88%;--muted-foreground:220 8% 69%;--accent:220 8% 15%;--border:220 8% 17%;--ring:220 10% 82%}*,*::before,*::after{box-sizing:border-box;border-color:hsl(var(--border))}html{scroll-behavior:smooth;font-family:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}body{margin:0;background-color:hsl(var(--background));color:hsl(var(--foreground));line-height:1.65;overflow-x:hidden}h1,h2,h3{margin:0;letter-spacing:-0.03em;line-height:1.15}p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}code,kbd,.mono{font-family:Consolas,ui-monospace,"SF Mono",SFMono-Regular,Menlo,Monaco,monospace;letter-spacing:0}:focus-visible{outline:1.5px solid hsl(var(--ring));outline-offset:2px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}.container{width:100%;max-width:1060px;margin:0 auto;padding:0 1.5rem}.brand-mark,.brand-wordmark{display:block;object-fit:contain;mix-blend-mode:multiply}.dark .brand-mark,.dark .brand-wordmark{filter:invert(1);mix-blend-mode:screen}.site-header{position:sticky;top:0;z-index:40;border-bottom:1px solid hsl(var(--border));background:hsl(var(--background) / 0.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}.header-inner{height:3.75rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand-link{display:inline-flex;align-items:center;gap:0.5rem;flex-shrink:0}.brand-mark{width:1.75rem;height:1.75rem}.brand-wordmark{height:1.1rem;width:auto}.nav-links{display:none;align-items:center;gap:0.25rem}.nav-links a{padding:0.4rem 0.7rem;border-radius:var(--radius);font-size:0.84rem;font-weight:500;color:hsl(var(--muted-foreground));transition:color 140ms,background-color 140ms}.nav-links a:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}.header-actions{display:flex;align-items:center;gap:0.45rem;flex-shrink:0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.45rem;border-radius:var(--radius);font-size:0.84rem;font-weight:500;padding:0.48rem 0.9rem;border:1px solid transparent;transition:background-color 140ms,border-color 140ms,opacity 140ms;white-space:nowrap}.btn-primary{background:hsl(var(--primary));color:hsl(var(--primary-foreground))}.btn-primary:hover{opacity:0.88}.btn-outline{background:hsl(var(--card));border-color:hsl(var(--border));color:hsl(var(--foreground))}.btn-outline:hover{background:hsl(var(--accent))}.btn-ghost{background:transparent;color:hsl(var(--muted-foreground))}.btn-ghost:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}.btn-icon{width:2.1rem;height:2.1rem;padding:0}.btn-sm{padding:0.3rem 0.65rem;font-size:0.78rem}.btn-lg{padding:0.68rem 1.2rem;font-size:0.9rem}.card{background:hsl(var(--card));color:hsl(var(--card-foreground));border:1px solid hsl(var(--border));border-radius:0.9rem}.badge{display:inline-flex;align-items:center;gap:0.4rem;border-radius:999px;padding:0.22rem 0.68rem;font-size:0.72rem;font-weight:500;border:1px solid hsl(var(--border));background:hsl(var(--secondary));color:hsl(var(--muted-foreground))}.heart-icon{color:hsl(var(--rose))}.hero{padding:4.75rem 0 4.5rem}.hero-center{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.15rem;max-width:46rem}.hero-title{font-size:clamp(2.25rem,5vw,3.5rem);font-weight:700;letter-spacing:-0.04em}.hero-title span{color:hsl(var(--muted-foreground));font-weight:500}.hero-lead{font-size:1.025rem;color:hsl(var(--muted-foreground));max-width:52ch}.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:0.65rem;padding-top:0.25rem}.hero-submeta{font-size:0.82rem;color:hsl(var(--muted-foreground))}.showcase-wrap{margin-top:3rem;display:flex;flex-direction:column;align-items:center;gap:1rem}.showcase-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:0.3rem;padding:0.4rem;border-radius:1rem;border:1px solid hsl(var(--border));background:hsl(var(--card))}.shot-tab{border:0;background:transparent;padding:0.3rem 0.72rem;border-radius:999px;font-size:0.76rem;font-weight:500;color:hsl(var(--muted-foreground));transition:background-color 140ms,color 140ms}.shot-tab[aria-selected="true"]{background:hsl(var(--primary));color:hsl(var(--primary-foreground))}.shot-frame{margin:0;width:100%;overflow:hidden;box-shadow:0 24px 60px -36px rgba(0,0,0,0.28)}.shot-frame img{display:block;width:100%;height:auto;aspect-ratio:1360 / 840;object-fit:cover;object-position:top center}.shot-caption-bar{padding:0.85rem 1.25rem;border-top:1px solid hsl(var(--border));display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem}.shot-caption-text{font-size:0.82rem;color:hsl(var(--muted-foreground))}.shot-caption-text strong{color:hsl(var(--foreground))}.shot-nav{display:inline-flex;align-items:center;gap:0.45rem;flex-shrink:0}.section{padding:4.5rem 0;border-top:1px solid hsl(var(--border))}.section-alt{background:hsl(var(--secondary) / 0.35)}.section-head{display:flex;flex-direction:column;gap:0.45rem;max-width:54ch;margin-bottom:2rem}.section-head h2{font-size:clamp(1.5rem,2.8vw,2rem);font-weight:700}.section-head p{color:hsl(var(--muted-foreground));font-size:0.95rem}.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0.875rem}.feature-card{padding:1.35rem;display:flex;flex-direction:column;gap:0.5rem;transition:border-color 140ms}.feature-card:hover{border-color:hsl(var(--foreground) / 0.25)}.feature-kicker{font-family:Consolas,ui-monospace,monospace;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:hsl(var(--muted-foreground))}.feature-card h3{font-size:1rem;font-weight:600}.feature-card p{font-size:0.85rem;color:hsl(var(--muted-foreground))}.mini-strip{margin-top:1rem;padding:1.25rem 1.35rem;display:flex;flex-direction:column;gap:0.85rem}.mini-strip-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0.5rem;font-size:0.9rem}.mini-strip-head span{font-size:0.8rem;color:hsl(var(--muted-foreground))}.pill-cloud{display:flex;flex-wrap:wrap;gap:0.45rem}.pill-cloud span{padding:0.3rem 0.7rem;border-radius:999px;border:1px solid hsl(var(--border));background:hsl(var(--background));font-size:0.78rem;color:hsl(var(--secondary-foreground))}.download-stack{display:flex;flex-direction:column;gap:1rem}.download-panel{gap:1.15rem}.download-hero-row{width:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:1.25rem}.download-primary{display:flex;flex-direction:column;align-items:flex-start;gap:0.65rem;max-width:36rem}.download-cta-col{display:flex;flex-direction:column;align-items:flex-start;gap:0.45rem;flex-shrink:0}.panel-card{min-width:0;max-width:100%;padding:1.65rem;display:flex;flex-direction:column;align-items:flex-start;gap:0.85rem}.muted-copy{font-size:0.9rem;color:hsl(var(--muted-foreground))}.muted-small{font-size:0.84rem;color:hsl(var(--muted-foreground))}.action-row{display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;margin-top:0.25rem}.checksum-bar{width:100%;min-width:0;max-width:100%;display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0.85rem;border-radius:var(--radius);border:1px solid hsl(var(--border));background:hsl(var(--secondary) / 0.55)}.checksum-label{font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:hsl(var(--muted-foreground));flex-shrink:0}.copy-btn{background:hsl(var(--card));border:1px solid hsl(var(--border));border-radius:0.35rem;padding:0.15rem 0.55rem;font-size:0.72rem;font-weight:500;color:hsl(var(--muted-foreground));flex-shrink:0;transition:background-color 140ms,color 140ms,border-color 140ms}.copy-btn:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}.checksum-value{flex:1 1 auto;min-width:0;font-size:0.76rem;line-height:1.4;color:hsl(var(--foreground));white-space:nowrap;overflow-x:auto;scrollbar-width:none;user-select:all}.checksum-value::-webkit-scrollbar{display:none}.install-callout{width:100%;display:flex;align-items:flex-start;gap:0.65rem;padding:0.75rem 0.95rem;border-radius:var(--radius);background:hsl(var(--secondary) / 0.38)}.install-callout-icon{flex-shrink:0;margin-top:0.18rem;color:hsl(var(--muted-foreground))}.install-note{line-height:1.65}.install-note strong{color:hsl(var(--foreground))}.ui-flow{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0.3rem;vertical-align:middle}.ui-chip{display:inline-block;padding:0.02rem 0.42rem;border-radius:0.35rem;border:1px solid hsl(var(--border));background:hsl(var(--card));color:hsl(var(--foreground));font-size:0.73rem;font-weight:500;line-height:1.45;white-space:nowrap}.storage-note{margin-top:auto;padding-top:0.85rem;border-top:1px solid hsl(var(--border));font-size:0.8rem;color:hsl(var(--muted-foreground));width:100%}.storage-note strong{color:hsl(var(--foreground))}.support-panel{align-items:center;text-align:center}.support-copy{display:flex;flex-direction:column;align-items:center;gap:0.65rem}.support-panel .action-row{justify-content:center}.qr-frame{background:#ffffff;border:1px solid hsl(var(--border));border-radius:0.85rem;padding:0.6rem;flex-shrink:0}.qr-frame img{display:block;width:9.75rem;height:9.75rem;object-fit:contain;border-radius:0.4rem}.text-link{text-decoration:underline;text-underline-offset:3px}.text-link:hover{color:hsl(var(--foreground))}kbd{background:hsl(var(--secondary));border:1px solid hsl(var(--border));border-radius:0.35rem;padding:0.1rem 0.4rem;font-size:0.74rem;white-space:nowrap}.faq-list{display:grid;gap:0.65rem;max-width:740px}.faq-trigger{width:100%;background:transparent;border:0;padding:1rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;text-align:left;font-weight:500;font-size:0.92rem}.faq-answer{padding:0 1.2rem 1rem;font-size:0.85rem;color:hsl(var(--muted-foreground))}.faq-answer[hidden]{display:none}.site-footer{border-top:1px solid hsl(var(--border));padding:2rem 0;font-size:0.8rem;color:hsl(var(--muted-foreground))}.footer-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}.footer-links{display:flex;flex-wrap:wrap;gap:0.65rem 1rem}.footer-links a:hover,.link-btn:hover{color:hsl(var(--foreground))}.link-btn{background:none;border:0;padding:0}.modal-backdrop{position:fixed;inset:0;z-index:60;background:rgba(10,11,14,0.55);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:1rem}.modal-backdrop[hidden]{display:none}.modal-dialog{width:100%;max-width:23rem;max-height:calc(100dvh - 2rem);overflow-y:auto;padding:1.5rem;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:1rem}.modal-dialog-wide{max-width:35rem;align-items:flex-start;text-align:left;gap:0.9rem}.modal-dialog-wide .checksum-value{font-size:0.7rem}.install-steps{margin:0;padding-left:1.15rem;display:flex;flex-direction:column;gap:0.55rem;line-height:1.55}.install-steps strong{color:hsl(var(--foreground))}.modal-footer-row{width:100%;display:flex;justify-content:flex-end;padding-top:0.15rem}.modal-close{position:absolute;top:0.75rem;right:0.75rem}.mobile-toggle{display:inline-flex}.mobile-menu{border-top:1px solid hsl(var(--border));padding:0.75rem 1.5rem 1rem;display:flex;flex-direction:column;gap:0.3rem;background:hsl(var(--card))}.mobile-menu[hidden]{display:none}.mobile-menu a{padding:0.45rem 0.6rem;border-radius:0.45rem;font-size:0.88rem;color:hsl(var(--muted-foreground))}.mobile-menu a:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}@media (max-width:639px){.site-header{background:hsl(var(--background) / 0.96);backdrop-filter:none;-webkit-backdrop-filter:none}.header-desktop-only{display:none}.container{padding:0 1rem}.hero{padding:3rem 0 3.25rem}.section{padding:3rem 0}.panel-card{padding:1.25rem}#theme-label{display:none}#theme-toggle{width:2.1rem;height:2.1rem;padding:0}.hero-cta,.hero-cta .btn,.download-cta-col,.download-cta-col .btn,.support-panel .action-row .btn{width:100%}.download-cta-col{align-items:center;text-align:center}.shot-caption-bar{padding:0.85rem 1rem}.shot-nav{width:100%;justify-content:space-between}.checksum-bar{flex-wrap:wrap;gap:0.45rem 0.65rem}.checksum-value{order:3;flex-basis:100%}.copy-btn{margin-left:auto}}@media (min-width:640px){.header-desktop-only{display:inline-flex}}@media (min-width:820px){.download-hero-row{flex-direction:row;align-items:center}.download-cta-col{align-items:flex-end}.support-panel{flex-direction:row;text-align:left}.support-copy{align-items:flex-start}.support-panel .action-row{justify-content:flex-start}}@media (min-width:960px){.nav-links{display:flex}.mobile-toggle{display:none}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feature-card,.btn,.shot-tab{transition:none}}.ms-store-banner{position:relative;overflow:hidden;padding:1.65rem;display:flex;flex-direction:column;gap:1.5rem;border-color:rgba(0,120,212,0.32);background:radial-gradient(circle at 88% 18%,rgba(0,120,212,0.16),transparent 55%),radial-gradient(circle at 12% 90%,rgba(56,189,248,0.08),transparent 50%),hsl(var(--card))}.ms-store-copy{display:flex;flex-direction:column;align-items:flex-start;gap:0.75rem;min-width:0}.ms-store-badge{border-color:rgba(0,120,212,0.32);background:rgba(0,120,212,0.1);color:#0078d4}.dark .ms-store-badge{color:#60b4ff}.btn-ms{background:#0f172a;color:#ffffff;border-color:rgba(255,255,255,0.14)}.dark .btn-ms{background:#0078d4;border-color:rgba(255,255,255,0.18)}.btn-ms:hover{opacity:0.9}.ms-store-visual{width:100%;border-radius:0.85rem;border:1px solid hsl(var(--border));background:hsl(var(--background));padding:0.85rem;display:flex;flex-direction:column;gap:0.75rem;box-shadow:0 20px 44px -26px rgba(0,120,212,0.35)}.ms-win-bar{display:flex;align-items:center;justify-content:space-between;gap:0.65rem}.ms-win-dots{display:inline-flex;gap:0.3rem}.ms-win-dots span{width:0.45rem;height:0.45rem;border-radius:999px;background:hsl(var(--border))}.ms-win-search{flex:1;max-width:13rem;padding:0.22rem 0.55rem;border-radius:999px;border:1px solid hsl(var(--border));background:hsl(var(--card));font-size:0.7rem;color:hsl(var(--muted-foreground));display:flex;align-items:center;gap:0.35rem}.ms-win-card{display:flex;align-items:center;justify-content:space-between;gap:0.75rem;padding:0.75rem;border-radius:0.65rem;border:1px solid hsl(var(--border));background:hsl(var(--card))}.ms-win-app{display:flex;align-items:center;gap:0.65rem;min-width:0}.ms-win-icon{width:2.6rem;height:2.6rem;border-radius:0.55rem;background:#ffffff;border:1px solid hsl(var(--border));display:flex;align-items:center;justify-content:center;flex-shrink:0}.ms-win-icon img{width:1.65rem;height:1.65rem;object-fit:contain}.ms-win-meta{display:flex;flex-direction:column;min-width:0}.ms-win-meta strong{font-size:0.86rem;line-height:1.2}.ms-win-meta span{font-size:0.7rem;color:hsl(var(--muted-foreground))}.ms-get-pill{padding:0.28rem 0.85rem;border-radius:0.4rem;background:#0078d4;color:#ffffff;font-size:0.75rem;font-weight:600;flex-shrink:0}.os-grid{display:grid;grid-template-columns:1fr;gap:1rem}.os-card{justify-content:space-between;padding:1.45rem}.os-card-head{width:100%;display:flex;align-items:center;justify-content:space-between;gap:0.5rem}.os-card-title{display:inline-flex;align-items:center;gap:0.55rem;font-size:1.15rem;font-weight:600;letter-spacing:-0.02em}.os-card-icon{width:2rem;height:2rem;border-radius:0.55rem;border:1px solid hsl(var(--border));background:hsl(var(--secondary));display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.os-card-actions{width:100%;display:flex;flex-direction:column;align-items:stretch;gap:0.5rem;margin-top:0.35rem}.os-card-actions .btn{width:100%}.os-card-sub{display:flex;align-items:center;justify-content:center;gap:0.5rem;font-size:0.78rem;color:hsl(var(--muted-foreground))}.hero-platforms{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0.45rem;font-size:0.78rem;color:hsl(var(--muted-foreground))}.platform-chip{display:inline-flex;align-items:center;gap:0.35rem;padding:0.24rem 0.65rem;border-radius:999px;border:1px solid hsl(var(--border));background:hsl(var(--card));color:hsl(var(--foreground));font-size:0.75rem;font-weight:500;transition:background-color 140ms,border-color 140ms}.platform-chip:hover{background:hsl(var(--accent))}.storage-verify-card{padding:1.1rem 1.35rem;display:flex;flex-direction:column;gap:0.75rem}.cmd-box{width:100%;display:flex;align-items:center;justify-content:space-between;gap:0.65rem;margin-top:0.4rem;padding:0.55rem 0.75rem;border-radius:var(--radius);border:1px solid hsl(var(--border));background:hsl(var(--secondary) / 0.65)}.cmd-box code{flex:1 1 auto;min-width:0;font-size:0.74rem;line-height:1.45;color:hsl(var(--foreground));white-space:pre-wrap;word-break:break-word}@media (min-width:820px){.ms-store-banner{flex-direction:row;align-items:center;justify-content:space-between}.ms-store-copy{flex:1.15}.ms-store-visual{flex:0.95;max-width:380px}}@media (min-width:900px){.os-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}</style>
 
     <!-- Structured Data (Schema.org JSON-LD) -->
     <script type="application/ld+json">
@@ -226,7 +226,7 @@
             <span id="theme-label">System</span>
           </button>
 
-          <a href="https://github.com/shayansaha85/prodwok-site/releases/download/v1.0.0/prodwok-setup.exe" download="prodwok-setup.exe" class="btn btn-primary">
+          <a href="#download" class="btn btn-primary">
             Download
           </a>
 
@@ -261,22 +261,36 @@
       <!-- Centered Minimalist Hero -->
       <section id="top" class="hero">
         <div class="container hero-center">
-          <span class="badge">v1.0.0 · Native Windows App · 100% Offline</span>
+          <span class="badge">v1.0.0 · Windows, macOS &amp; Linux · 100% Offline</span>
           <h1 class="hero-title">
             One calm workspace. <span>Zero cloud lock-in.</span>
           </h1>
           <p class="hero-lead">
             Tasks, Pomodoro, Kanban boards, Calendar, Habits, Expenses, Rich Notes, Whiteboard, and
-            11 Mini Tools - bundled into one fast, local-first Windows app.
+            11 Mini Tools - bundled into one fast, local-first desktop app.
           </p>
           <div class="hero-cta">
-            <a href="https://github.com/shayansaha85/prodwok-site/releases/download/v1.0.0/prodwok-setup.exe" download="prodwok-setup.exe" class="btn btn-primary btn-lg">
+            <a href="#download" class="btn btn-primary btn-lg">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                 <polyline points="7 10 12 15 17 10"/>
                 <line x1="12" y1="15" x2="12" y2="3"/>
               </svg>
-              <span>Download for Windows</span>
+              <span>Download prodwok</span>
+            </a>
+            <a
+              href="https://apps.microsoft.com/detail/9n223k13sdw4?hl=en-US&gl=IN"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ms btn-lg"
+            >
+              <svg width="15" height="15" viewBox="0 0 21 21" aria-hidden="true">
+                <rect x="1" y="1" width="9" height="9" fill="#f25022"/>
+                <rect x="11" y="1" width="9" height="9" fill="#7fba00"/>
+                <rect x="1" y="11" width="9" height="9" fill="#00a4ef"/>
+                <rect x="11" y="11" width="9" height="9" fill="#ffb900"/>
+              </svg>
+              <span>Microsoft Store</span>
             </a>
             <button type="button" class="btn btn-outline btn-lg" data-open-support>
               <svg class="heart-icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -285,9 +299,33 @@
               <span>Support Developer</span>
             </button>
           </div>
-          <p class="hero-submeta">
-            Free · No account required · Saves directly to <code class="mono">Documents\.prodwok</code>
-          </p>
+          <div class="hero-platforms">
+            <span>Available for</span>
+            <a href="#download-windows" class="platform-chip">
+              <svg width="12" height="12" viewBox="0 0 21 21" aria-hidden="true">
+                <rect x="1" y="1" width="9" height="9" fill="#f25022"/>
+                <rect x="11" y="1" width="9" height="9" fill="#7fba00"/>
+                <rect x="1" y="11" width="9" height="9" fill="#00a4ef"/>
+                <rect x="11" y="11" width="9" height="9" fill="#ffb900"/>
+              </svg>
+              <span>Windows</span>
+            </a>
+            <a href="#download-macos" class="platform-chip">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.05.62-2.71 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.07-.52 2.71-1.3"/>
+              </svg>
+              <span>macOS</span>
+            </a>
+            <a href="#download-linux" class="platform-chip">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polyline points="4 17 10 11 4 5"/>
+                <line x1="12" y1="19" x2="20" y2="19"/>
+              </svg>
+              <span>Linux</span>
+            </a>
+            <span>·</span>
+            <span>Free · Zero cloud lock-in</span>
+          </div>
         </div>
 
         <!-- Real App Screenshot Showcase -->
@@ -411,48 +449,222 @@
       <!-- Storage + Download + Support -->
       <section id="download" class="section">
         <div class="container download-stack">
-          <div class="card panel-card download-panel">
-            <div class="download-hero-row">
-              <div class="download-primary">
-                <span class="badge">Windows 10 / 11 (x64)</span>
-                <h2 style="font-size: 1.5rem;">Download prodwok</h2>
-                <p class="muted-copy">
-                  Run <code class="mono">prodwok-setup.exe</code> to install prodwok natively on
-                  Windows with Desktop &amp; Start Menu shortcuts - runs 100% offline with zero internet required.
-                </p>
-              </div>
-              <div class="download-cta-col">
-                <a href="https://github.com/shayansaha85/prodwok-site/releases/download/v1.0.0/prodwok-setup.exe" download="prodwok-setup.exe" class="btn btn-primary btn-lg">
-                  Download Installer (88.5 MB)
+          <!-- Microsoft Store Spotlight -->
+          <div class="card ms-store-banner">
+            <div class="ms-store-copy">
+              <span class="badge ms-store-badge">
+                <svg width="12" height="12" viewBox="0 0 21 21" aria-hidden="true">
+                  <rect x="1" y="1" width="9" height="9" fill="#f25022"/>
+                  <rect x="11" y="1" width="9" height="9" fill="#7fba00"/>
+                  <rect x="1" y="11" width="9" height="9" fill="#00a4ef"/>
+                  <rect x="11" y="11" width="9" height="9" fill="#ffb900"/>
+                </svg>
+                <span>Now on Microsoft Store</span>
+              </span>
+              <h2 style="font-size: 1.45rem;">Get prodwok on Microsoft Store</h2>
+              <p class="muted-copy">
+                Install officially from the Microsoft Store with automatic updates and Microsoft-signed
+                verification — no SmartScreen prompts, 100% free and offline.
+              </p>
+              <div class="action-row">
+                <a
+                  href="https://apps.microsoft.com/detail/9n223k13sdw4?hl=en-US&gl=IN"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ms btn-lg"
+                >
+                  <svg width="15" height="15" viewBox="0 0 21 21" aria-hidden="true">
+                    <rect x="1" y="1" width="9" height="9" fill="#f25022"/>
+                    <rect x="11" y="1" width="9" height="9" fill="#7fba00"/>
+                    <rect x="1" y="11" width="9" height="9" fill="#00a4ef"/>
+                    <rect x="11" y="11" width="9" height="9" fill="#ffb900"/>
+                  </svg>
+                  <span>Get it from Microsoft Store</span>
                 </a>
-                <span class="muted-small">Version 1.0.0 · Windows x64 Setup</span>
+                <span class="muted-small">Windows 10 &amp; 11 · Verified Publisher</span>
               </div>
             </div>
 
+            <div class="ms-store-visual" aria-hidden="true">
+              <div class="ms-win-bar">
+                <div class="ms-win-dots"><span></span><span></span><span></span></div>
+                <div class="ms-win-search">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                  </svg>
+                  <span>prodwok</span>
+                </div>
+                <svg width="13" height="13" viewBox="0 0 21 21">
+                  <rect x="1" y="1" width="9" height="9" fill="#f25022"/>
+                  <rect x="11" y="1" width="9" height="9" fill="#7fba00"/>
+                  <rect x="1" y="11" width="9" height="9" fill="#00a4ef"/>
+                  <rect x="11" y="11" width="9" height="9" fill="#ffb900"/>
+                </svg>
+              </div>
+
+              <div class="ms-win-card">
+                <div class="ms-win-app">
+                  <div class="ms-win-icon">
+                    <img src="assets/logo.png" alt="" width="26" height="26" loading="lazy" decoding="async" />
+                  </div>
+                  <div class="ms-win-meta">
+                    <strong>prodwok</strong>
+                    <span>Shayan Saha · Productivity · Free</span>
+                  </div>
+                </div>
+                <span class="ms-get-pill">Get</span>
+              </div>
+
+              <div class="pill-cloud" style="gap: 0.35rem;">
+                <span>Microsoft Signed</span>
+                <span>IARC 3+</span>
+                <span>Zero SmartScreen</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 OS Download Sections: Windows, macOS, Linux -->
+          <div class="section-head" style="margin-bottom: 0.25rem;">
+            <h2>Download for your OS</h2>
+            <p>Choose Windows, macOS, or Linux — 100% free, local-first, and offline.</p>
+          </div>
+
+          <div id="unix-downloads" class="os-grid">
+            <!-- Windows Section -->
+            <article id="download-windows" class="card panel-card os-card">
+              <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.65rem; width: 100%;">
+                <div class="os-card-head">
+                  <h3 class="os-card-title">
+                    <span class="os-card-icon">
+                      <svg width="14" height="14" viewBox="0 0 21 21" aria-hidden="true">
+                        <rect x="1" y="1" width="9" height="9" fill="#f25022"/>
+                        <rect x="11" y="1" width="9" height="9" fill="#7fba00"/>
+                        <rect x="1" y="11" width="9" height="9" fill="#00a4ef"/>
+                        <rect x="11" y="11" width="9" height="9" fill="#ffb900"/>
+                      </svg>
+                    </span>
+                    <span>Windows</span>
+                  </h3>
+                  <span class="badge">10 &amp; 11 · x64</span>
+                </div>
+                <p class="muted-copy">
+                  Get automatic updates and Microsoft-signed verification via the Microsoft Store, or
+                  use the offline setup package.
+                </p>
+              </div>
+              <div class="os-card-actions">
+                <a
+                  href="https://github.com/shayansaha85/prodwok-site/releases/download/v1.0.0/prodwok-setup.exe"
+                  download="prodwok-setup.exe"
+                  class="btn btn-primary"
+                >
+                  Download for Windows
+                </a>
+                <div class="os-card-sub">
+                  <a
+                    href="https://apps.microsoft.com/detail/9n223k13sdw4?hl=en-US&gl=IN"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-link"
+                  >
+                    Microsoft Store
+                  </a>
+                  <span>·</span>
+                  <span>88.5 MB · v1.0.0</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- macOS Section -->
+            <article id="download-macos" class="card panel-card os-card">
+              <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.65rem; width: 100%;">
+                <div class="os-card-head">
+                  <h3 class="os-card-title">
+                    <span class="os-card-icon">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.05.62-2.71 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.07-.52 2.71-1.3"/>
+                      </svg>
+                    </span>
+                    <span>macOS</span>
+                  </h3>
+                  <span class="badge">Apple Silicon &amp; Intel</span>
+                </div>
+                <p class="muted-copy">
+                  Self-contained native Mac zip launcher — zero Node.js or Gatekeeper prompts.
+                  Includes a one-time background service script or Terminal launch.
+                </p>
+              </div>
+              <div class="os-card-actions">
+                <a
+                  href="https://github.com/shayansaha85/prodwok-codebase/releases/download/v1.0.0/prodwok-1.0.0-mac.zip"
+                  download="prodwok-1.0.0-mac.zip"
+                  data-open-unix="mac"
+                  class="btn btn-primary"
+                >
+                  Download for macOS
+                </a>
+                <div class="os-card-sub">
+                  <button type="button" class="link-btn text-link" data-open-unix="mac">
+                    Install steps
+                  </button>
+                  <span>·</span>
+                  <span>.zip · v1.0.0</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Linux Section -->
+            <article id="download-linux" class="card panel-card os-card">
+              <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.65rem; width: 100%;">
+                <div class="os-card-head">
+                  <h3 class="os-card-title">
+                    <span class="os-card-icon">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <polyline points="4 17 10 11 4 5"/>
+                        <line x1="12" y1="19" x2="20" y2="19"/>
+                      </svg>
+                    </span>
+                    <span>Linux</span>
+                  </h3>
+                  <span class="badge">x64 &amp; ARM64</span>
+                </div>
+                <p class="muted-copy">
+                  Standalone Linux binary zip with automatic free-port selection, browser launch,
+                  and a one-command <code class="mono">systemd</code> service installer.
+                </p>
+              </div>
+              <div class="os-card-actions">
+                <a
+                  href="https://github.com/shayansaha85/prodwok-codebase/releases/download/v1.0.0/prodwok-1.0.0-linux.zip"
+                  download="prodwok-1.0.0-linux.zip"
+                  data-open-unix="linux"
+                  class="btn btn-primary"
+                >
+                  Download for Linux
+                </a>
+                <div class="os-card-sub">
+                  <button type="button" class="link-btn text-link" data-open-unix="linux">
+                    Install steps
+                  </button>
+                  <span>·</span>
+                  <span>.zip · v1.0.0</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="card storage-verify-card">
+            <div class="muted-small">
+              <strong style="color: hsl(var(--foreground));">Local-first storage:</strong> Saves to
+              <code class="mono">Documents\.prodwok\prodwok-data.json</code> (or any custom folder / IndexedDB) with 1-click JSON backup &amp; restore.
+            </div>
             <div class="checksum-bar">
-              <span class="checksum-label">SHA-256</span>
+              <span class="checksum-label">Windows Offline SHA-256</span>
               <code id="installer-sha256" class="mono checksum-value">016ee5c8668954d8e56a6b87ce8f22d4915cbb295232974ab0282ce6985d4af5</code>
               <button type="button" class="copy-btn" data-copy-sha256 aria-label="Copy SHA-256 checksum">
                 Copy
               </button>
-            </div>
-
-            <div class="install-callout">
-              <svg class="install-callout-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                <path d="M12 8v4"/>
-                <path d="M12 16h.01"/>
-              </svg>
-              <p class="muted-small install-note">
-                <strong>First-time Windows prompt:</strong> SmartScreen may ask to confirm new
-                independent apps. Click
-                <span class="ui-flow"><span class="ui-chip">More info</span> → <span class="ui-chip">Run anyway</span></span>
-                to install, or verify the installer with the checksum above.
-              </p>
-            </div>
-
-            <div class="storage-note">
-              <strong>Local-first storage:</strong> Saves to <code class="mono">Documents\.prodwok\prodwok-data.json</code>, any custom folder, or local IndexedDB with 1-click JSON backup &amp; restore.
             </div>
           </div>
 
@@ -558,7 +770,7 @@
       <div class="container footer-inner">
         <div style="display: flex; align-items: center; gap: 0.6rem;">
           <img src="assets/logo-mark.webp" alt="prodwok icon" width="20" height="20" class="brand-mark" style="width: 20px; height: 20px;" loading="lazy" decoding="async" />
-          <span><strong>prodwok</strong> · Offline Windows productivity app</span>
+          <span><strong>prodwok</strong> · Offline desktop productivity app</span>
         </div>
         <div class="footer-links">
           <a href="#screenshots">Screenshots</a>
@@ -683,6 +895,40 @@
             Copy
           </button>
         </div>
+        <div class="modal-footer-row">
+          <button type="button" class="btn btn-primary" data-close-modal>Got it</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- macOS / Linux Install Instructions Modal -->
+    <div
+      id="unix-download-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="unix-modal-title"
+      hidden
+    >
+      <div class="card modal-dialog modal-dialog-wide">
+        <button
+          id="close-unix-modal"
+          type="button"
+          class="btn btn-ghost btn-icon modal-close"
+          data-close-modal
+          aria-label="Close install instructions modal"
+        >
+          ✕
+        </button>
+        <span id="unix-modal-badge" class="badge">Downloading · macOS Zip</span>
+        <h3 id="unix-modal-title" style="font-size: 1.1rem; font-weight: 600;">
+          Installing prodwok on macOS
+        </h3>
+        <p class="muted-small" style="line-height: 1.55;">
+          Your download should start automatically. If not,
+          <a id="unix-modal-fallback" href="#" class="text-link">click here to download</a>.
+        </p>
+        <ol id="unix-modal-steps" class="install-steps muted-small" style="width: 100%;"></ol>
         <div class="modal-footer-row">
           <button type="button" class="btn btn-primary" data-close-modal>Got it</button>
         </div>
