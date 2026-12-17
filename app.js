@@ -80,14 +80,33 @@
     },
   };
 
+  const SHOT_KEYS = Object.keys(SHOTS);
+  const showcaseEl = document.getElementById('screenshots');
   const shotImg = document.getElementById('active-screenshot');
   const shotCaption = document.getElementById('active-caption');
   const shotCounter = document.getElementById('shot-counter');
-  const shotTabs = Array.from(document.querySelectorAll('.shot-tab'));
-  const shotPrev = document.getElementById('shot-prev');
-  const shotNext = document.getElementById('shot-next');
+  const shotDotsWrap = document.getElementById('shot-dots');
   const prefetchedShots = new Set();
+  const shotDots = [];
   let activeShotIdx = 0;
+  let carouselTimer = null;
+  let carouselPaused = false;
+
+  if (shotDotsWrap) {
+    SHOT_KEYS.forEach((key, idx) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'shot-dot';
+      dot.setAttribute('aria-label', `Show ${SHOTS[key].title}`);
+      dot.setAttribute('aria-current', idx === 0 ? 'true' : 'false');
+      dot.addEventListener('click', () => {
+        selectShot(idx, idx < activeShotIdx ? -1 : 1);
+        restartCarousel();
+      });
+      shotDotsWrap.appendChild(dot);
+      shotDots.push(dot);
+    });
+  }
 
   function getShotPaths(key) {
     const data = key ? SHOTS[key] : null;
@@ -102,10 +121,9 @@
   }
 
   function prefetchShot(index) {
-    if (shotTabs.length === 0) return;
-    const safeIdx = (index + shotTabs.length) % shotTabs.length;
-    const key = shotTabs[safeIdx]?.getAttribute('data-shot');
-    const paths = getShotPaths(key);
+    if (SHOT_KEYS.length === 0) return;
+    const safeIdx = (index + SHOT_KEYS.length) % SHOT_KEYS.length;
+    const paths = getShotPaths(SHOT_KEYS[safeIdx]);
     if (!paths) return;
     const target = window.innerWidth * (window.devicePixelRatio || 1) > 1200
       ? paths.src
@@ -116,33 +134,105 @@
     img.src = target;
   }
 
-  function selectShot(index) {
-    if (shotTabs.length === 0) return;
-    const safeIdx = (index + shotTabs.length) % shotTabs.length;
-    const tab = shotTabs[safeIdx];
-    const key = tab?.getAttribute('data-shot');
-    const paths = getShotPaths(key);
+  function selectShot(index, dir = 1) {
+    if (SHOT_KEYS.length === 0) return;
+    const safeIdx = (index + SHOT_KEYS.length) % SHOT_KEYS.length;
+    const paths = getShotPaths(SHOT_KEYS[safeIdx]);
     if (!paths || !shotImg || !shotCaption) return;
     const { data, src, srcset } = paths;
     const alreadyActive = activeShotIdx === safeIdx && shotImg.getAttribute('src') === src;
     activeShotIdx = safeIdx;
+    prefetchShot(safeIdx + 1);
     if (alreadyActive) return;
 
-    shotTabs.forEach((t, i) => t.setAttribute('aria-selected', String(i === safeIdx)));
+    shotDots.forEach((d, i) => d.setAttribute('aria-current', String(i === safeIdx)));
+    shotImg.classList.remove('anim-next', 'anim-prev');
     shotImg.srcset = srcset;
     shotImg.src = src;
     shotImg.alt = data.alt;
+    void shotImg.offsetWidth;
+    shotImg.classList.add(dir < 0 ? 'anim-prev' : 'anim-next');
     shotCaption.innerHTML = `<strong>${data.title}</strong> — ${data.desc}`;
-    if (shotCounter) shotCounter.textContent = `${safeIdx + 1} / ${shotTabs.length}`;
+    if (shotCounter) shotCounter.textContent = `${safeIdx + 1} / ${SHOT_KEYS.length}`;
   }
 
-  shotTabs.forEach((tab, idx) => {
-    tab.addEventListener('click', () => selectShot(idx));
-    tab.addEventListener('pointerenter', () => prefetchShot(idx), { passive: true });
-    tab.addEventListener('focus', () => prefetchShot(idx), { passive: true });
+  function stopCarousel() {
+    if (carouselTimer) {
+      clearInterval(carouselTimer);
+      carouselTimer = null;
+    }
+  }
+
+  function startCarousel() {
+    stopCarousel();
+    if (
+      carouselPaused ||
+      document.hidden ||
+      !shotImg ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return;
+    }
+    carouselTimer = setInterval(() => selectShot(activeShotIdx + 1), 4000);
+  }
+
+  function restartCarousel() {
+    startCarousel();
+  }
+
+  document.querySelectorAll('[data-shot-prev]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectShot(activeShotIdx - 1, -1);
+      restartCarousel();
+    });
   });
-  shotPrev?.addEventListener('click', () => selectShot(activeShotIdx - 1));
-  shotNext?.addEventListener('click', () => selectShot(activeShotIdx + 1));
+  document.querySelectorAll('[data-shot-next]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectShot(activeShotIdx + 1, 1);
+      restartCarousel();
+    });
+  });
+
+  if (showcaseEl) {
+    showcaseEl.addEventListener('pointerenter', () => {
+      carouselPaused = true;
+      stopCarousel();
+    });
+    showcaseEl.addEventListener('pointerleave', () => {
+      carouselPaused = false;
+      startCarousel();
+    });
+    showcaseEl.addEventListener('focusin', () => {
+      carouselPaused = true;
+      stopCarousel();
+    });
+    showcaseEl.addEventListener('focusout', (e) => {
+      if (!showcaseEl.contains(e.relatedTarget)) {
+        carouselPaused = false;
+        startCarousel();
+      }
+    });
+
+    let touchStartX = 0;
+    showcaseEl.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0]?.clientX ?? 0;
+    }, { passive: true });
+    showcaseEl.addEventListener('touchend', (e) => {
+      const dx = (e.changedTouches[0]?.clientX ?? 0) - touchStartX;
+      if (Math.abs(dx) > 40) {
+        const dir = dx < 0 ? 1 : -1;
+        selectShot(activeShotIdx + dir, dir);
+        restartCarousel();
+      }
+    }, { passive: true });
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stopCarousel();
+    else startCarousel();
+  });
+
+  startCarousel();
 
   function getSavedTheme() {
     const saved = localStorage.getItem(THEME_KEY);

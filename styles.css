@@ -1284,6 +1284,114 @@ kbd {
   gap: 0.75rem;
 }
 
+.shot-stage {
+  position: relative;
+  overflow: hidden;
+  background: hsl(var(--background));
+}
+
+.shot-stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1360 / 840;
+  object-fit: cover;
+  object-position: top center;
+}
+
+@keyframes shot-enter-next {
+  from {
+    opacity: 0.35;
+    transform: translateX(28px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes shot-enter-prev {
+  from {
+    opacity: 0.35;
+    transform: translateX(-28px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.shot-stage img.anim-next {
+  animation: shot-enter-next 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shot-stage img.anim-prev {
+  animation: shot-enter-prev 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shot-stage img.anim-next,
+  .shot-stage img.anim-prev {
+    animation: none;
+  }
+}
+
+.shot-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card) / 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: hsl(var(--foreground));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.35);
+  transition: background-color 140ms, transform 140ms, opacity 140ms;
+  z-index: 2;
+}
+
+.shot-arrow:hover {
+  background: hsl(var(--card));
+  transform: translateY(-50%) scale(1.06);
+}
+
+.shot-arrow-prev {
+  left: 0.75rem;
+}
+
+.shot-arrow-next {
+  right: 0.75rem;
+}
+
+.shot-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.65rem 1rem;
+}
+
+.shot-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: hsl(var(--border));
+  transition: width 180ms ease, background-color 180ms ease;
+}
+
+.shot-dot[aria-current="true"] {
+  width: 1.35rem;
+  background: hsl(var(--primary));
+}
+
 .cmd-box {
   width: 100%;
   display: flex;
