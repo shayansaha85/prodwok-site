@@ -4,6 +4,17 @@ Chronological record of changes from the initial release (`v1.0.0`) onward.
 
 ---
 
+## 2026-12-20
+
+### Christmas Theme
+- **Seasonal layer:** Added `christmas.css` and `christmas.js`, loaded after the base files on `index.html`, `404.html`, and `privacy.html`. `styles.css` and `app.js` are unchanged, so reverting this commit restores the regular site.
+- **Hero:** Inline SVG winter valley (morning in light theme, night with aurora in dark theme), canvas snowfall, a tree that lights up on load, and a live countdown to 25 December.
+- **Sections:** Snow-capped workspace tiles, an advent calendar that opens a door each December day, Mini Tools on a light string, gift-box download cards, and a treeline footer.
+- **Santa-hat logo:** Added `logo-santa.webp` (light), `logo-santa-dark.webp` (dark theme and footer), and `logo-santa-icon.webp` (browser tab), generated from `logo-santa-transparent.png`.
+- **Assets & accessibility:** Self-hosted the `Elsie` display font (OFL, 10 KB). All motion is off under `prefers-reduced-motion: reduce`.
+
+---
+
 ## 2026-12-18
 
 ### Screenshot Carousel & Visual Polish (`8dafd4e`)
