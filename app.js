@@ -77,6 +77,7 @@
   const unixBadge = document.getElementById('unix-modal-badge');
   const unixTitle = document.getElementById('unix-modal-title');
   const unixFallback = document.getElementById('unix-modal-fallback');
+  const unixVideo = document.getElementById('unix-modal-video');
   const unixSteps = document.getElementById('unix-modal-steps');
   let activeModal = null;
   let lastOpener = null;
@@ -85,6 +86,7 @@
     mac: {
       badge: 'macOS · Apple Silicon & Intel',
       title: 'Installing prodwok on macOS',
+      video: 'https://www.youtube.com/watch?v=mv8kQTsHGgU&t=104s',
       url: 'https://github.com/shayansaha85/prodwok-codebase/releases/download/v1.0.0/prodwok-1.0.0-mac.zip',
       steps: [
         {
@@ -108,6 +110,7 @@
     linux: {
       badge: 'Linux · x64 & ARM64',
       title: 'Installing prodwok on Linux',
+      video: 'https://www.youtube.com/watch?v=mv8kQTsHGgU&t=174s',
       url: 'https://github.com/shayansaha85/prodwok-codebase/releases/download/v1.0.0/prodwok-1.0.0-linux.zip',
       steps: [
         {
@@ -155,6 +158,7 @@
     if (!info || !unixModal) return;
     if (unixBadge) unixBadge.textContent = info.badge;
     if (unixTitle) unixTitle.textContent = info.title;
+    if (unixVideo) unixVideo.setAttribute('href', info.video);
     if (unixFallback) {
       unixFallback.setAttribute('href', info.url);
       unixFallback.setAttribute('download', info.url.split('/').pop() || '');
