@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How to Plan a Focused Day in 10 Minutes — prodwok Blog</title>
+    <meta
+      name="description"
+      content="A simple 10-minute morning routine to pick what matters, time-box it, and protect your focus — no app overload required."
+    />
+    <meta name="author" content="Shayan Saha" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.prodwok.com/blog/plan-a-focused-day-in-10-minutes.html" />
+
+    <meta name="theme-color" content="#f3f8fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09161b" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/webp" href="../assets/logo-santa-icon.webp" />
+    <link rel="apple-touch-icon" href="../assets/logo.png" />
+
+    <!-- Prevent theme flash before CSS paints -->
+    <script>
+      (function () {
+        var t = localStorage.getItem('prodwok-website-theme') || 'system';
+        var d = t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (d) document.documentElement.classList.add('dark');
+      })();
+    </script>
+
+    <link rel="stylesheet" href="../styles.css" />
+    <style>
+      .blog-main { padding: 3.5rem 0 4.5rem; }
+      .blog-wrap { max-width: 780px; display: flex; flex-direction: column; gap: 1.5rem; }
+      .blog-head { display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+      .blog-head h1 { font-size: clamp(1.85rem, 3.6vw, 2.5rem); font-weight: 700; letter-spacing: -0.035em; }
+      .post-card { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.5rem; transition: border-color 140ms; }
+      .post-card:hover { border-color: hsl(var(--ring) / 0.45); }
+      .post-card h2 { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.02em; }
+      .post-meta { font-size: 0.78rem; color: hsl(var(--muted-foreground)); }
+      .post-more { font-size: 0.85rem; font-weight: 500; }
+      .post-body { padding: 1.75rem; display: flex; flex-direction: column; gap: 1rem; }
+      .post-body h2 { font-size: 1.15rem; font-weight: 600; letter-spacing: -0.015em; margin-top: 0.75rem; }
+      .post-body p, .post-body li { font-size: 0.95rem; color: hsl(var(--muted-foreground)); line-height: 1.75; }
+      .post-body strong { color: hsl(var(--foreground)); }
+      .post-body ul, .post-body ol { margin: 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.45rem; }
+      .post-cta { margin-top: 0.5rem; padding-top: 1.25rem; border-top: 1px solid hsl(var(--border)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
+      @media (max-width: 639px) { .blog-main { padding: 2.25rem 0 3rem; } .post-body, .post-card { padding: 1.25rem; } }
+    </style>
+    <link rel="stylesheet" href="../christmas.css" />
+  </head>
+  <body>
+    <a class="sr-only" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand-link" aria-label="prodwok home">
+          <img src="../assets/logo-santa.webp" alt="prodwok icon" width="36" height="36" class="brand-mark" decoding="async" />
+          <img src="../assets/wordmark.webp" alt="prodwok" width="76" height="18" class="brand-wordmark" decoding="async" />
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="../index.html#workspace">Workspace</a>
+          <a href="../index.html#tools">Tools</a>
+          <a href="../index.html#download">Download</a>
+          <a href="../index.html#support">Support</a>
+          <a href="../blog.html">Blog</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="social-links header-social">
+            <a href="https://instagram.com/getprodwok" target="_blank" rel="noopener noreferrer" aria-label="prodwok on Instagram (@getprodwok)" title="Instagram @getprodwok"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></svg></a>
+            <a href="https://youtube.com/@prodwok" target="_blank" rel="noopener noreferrer" aria-label="prodwok on YouTube (@prodwok)" title="YouTube @prodwok"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
+            <a href="https://x.com/getprodwok" target="_blank" rel="noopener noreferrer" aria-label="prodwok on X (@getprodwok)" title="X @getprodwok"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg></a>
+            <a href="https://www.threads.com/@getprodwok" target="_blank" rel="noopener noreferrer" aria-label="prodwok on Threads (@getprodwok)" title="Threads @getprodwok"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z" /></svg></a>
+          </div>
+
+          <button
+            id="theme-toggle"
+            type="button"
+            class="btn btn-outline btn-icon"
+            aria-label="Switch color theme"
+            title="Switch color theme"
+          >
+            <svg class="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg>
+            <svg class="theme-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>
+          </button>
+
+          <a href="../index.html#download" class="btn btn-primary">Download</a>
+
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="btn btn-outline btn-icon mobile-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <a href="../index.html">Home</a>
+        <a href="../index.html#workspace">Workspace</a>
+        <a href="../index.html#tools">Tools</a>
+        <a href="../index.html#download">Download</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../index.html#support">Support Developer</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <div class="social-links menu-social">
+          <a href="https://instagram.com/getprodwok" target="_blank" rel="noopener noreferrer" aria-label="prodwok on Instagram (@getprodwok)" title="Instagram @getprodwok"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></svg></a>
+          <a href="https://youtube.com/@prodwok" target="_blank" rel="noopener noreferrer" aria-label="prodwok on YouTube (@prodwok)" title="YouTube @prodwok"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
+          <a href="https://x.com/getprodwok" target="_blank" rel="noopener noreferrer" aria-label="prodwok on X (@getprodwok)" title="X @getprodwok"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg></a>
+          <a href="https://www.threads.com/@getprodwok" target="_blank" rel="noopener noreferrer" aria-label="prodwok on Threads (@getprodwok)" title="Threads @getprodwok"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z" /></svg></a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="blog-main">
+      <div class="container blog-wrap">
+        <div class="blog-head">
+          <a href="../blog.html" class="badge">&larr; All articles</a>
+          <h1>How to Plan a Focused Day in 10 Minutes</h1>
+          <p class="post-meta">December 21, 2026 · 5 min read · by Shayan Saha</p>
+        </div>
+
+        <article class="card post-body">
+          <p>
+            Most busy days are not lost to hard work — they are lost to <strong>unclear work</strong>. You open
+            your laptop, check messages, answer something small, and suddenly it is noon. A short planning ritual
+            fixes this. Here is the 10-minute routine I use every morning before touching email.
+          </p>
+
+          <h2>1. Brain dump everything (2 minutes)</h2>
+          <p>
+            Write down every task, worry and errand floating in your head. Do not sort or judge yet. Getting it out
+            of your head and into one list frees up attention and stops the nagging feeling that you are forgetting
+            something.
+          </p>
+
+          <h2>2. Pick your three priorities (2 minutes)</h2>
+          <p>
+            From that list, choose the <strong>three tasks</strong> that would make today a good day if they were
+            the only things you finished. At least one should move a bigger goal forward, not just clear clutter.
+            Everything else is a bonus.
+          </p>
+
+          <h2>3. Time-box them on your calendar (3 minutes)</h2>
+          <p>
+            A task without a time slot is a wish. Give each priority a block in your day, starting with the hardest
+            one when your energy is highest. Leave buffer between blocks — things always take longer than planned.
+          </p>
+
+          <h2>4. Batch the small stuff (2 minutes)</h2>
+          <p>
+            Messages, quick replies and admin go into one or two short batches instead of leaking across the whole
+            day. Fifteen minutes before lunch and fifteen at the end of the day is usually enough.
+          </p>
+
+          <h2>5. Decide how you will protect focus (1 minute)</h2>
+          <ul>
+            <li><strong>Work in sprints:</strong> 25 minutes of focus, 5 minutes of rest (the Pomodoro technique).</li>
+            <li><strong>Close what you do not need:</strong> one task, one window, notifications off.</li>
+            <li><strong>Park distractions:</strong> when an idea pops up, jot it in a quick note and return to the task.</li>
+          </ul>
+
+          <h2>End the day with a 2-minute review</h2>
+          <p>
+            Before you stop, tick off what got done, move unfinished items to tomorrow, and note one thing that went
+            well. This closes the loop, makes tomorrow's plan faster, and turns planning into a habit instead of a
+            chore.
+          </p>
+
+          <p>
+            The routine works on paper, but it is easier when your list, calendar, timer and notes live in one
+            place. That is exactly why we built <strong>prodwok</strong> — To-Do lists, Calendar, Pomodoro timer,
+            Habits and Notes in a single offline desktop app, with your data stored only on your device.
+          </p>
+
+          <div class="post-cta">
+            <span class="post-meta">Try the routine tomorrow morning.</span>
+            <a href="../index.html#download" class="btn btn-primary">Download prodwok</a>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-row">
+            <img src="../assets/logo-santa.webp" alt="prodwok icon" width="30" height="30" class="brand-mark" style="width: 30px; height: 30px;" loading="lazy" decoding="async" />
+            <strong>prodwok</strong>
+          </div>
+          <p>Offline desktop productivity app. Your data stays on your device.</p>
+        </div>
+        <nav class="footer-links footer-col" aria-label="Product">
+          <h2 class="footer-heading">Product</h2>
+          <a href="../index.html#workspace">Workspace</a>
+          <a href="../index.html#tools">Tools</a>
+          <a href="../index.html#download">Download</a>
+          <a href="../index.html#faq">FAQ</a>
+        </nav>
+        <nav class="footer-links footer-col" aria-label="Resources">
+          <h2 class="footer-heading">Resources</h2>
+          <a href="../blog.html">Blog</a>
+          <a href="../index.html#support">Support Developer</a>
+          <a href="mailto:prodwok.support@gmail.com">Contact</a>
+          <a href="../privacy.html">Privacy Policy</a>
+        </nav>
+        <nav class="footer-links footer-col" aria-label="Follow prodwok">
+          <h2 class="footer-heading">Follow</h2>
+          <a href="https://instagram.com/getprodwok" target="_blank" rel="noopener noreferrer" aria-label="Instagram (@getprodwok)"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></svg><span>Instagram</span></a>
+          <a href="https://youtube.com/@prodwok" target="_blank" rel="noopener noreferrer" aria-label="YouTube (@prodwok)"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg><span>YouTube</span></a>
+          <a href="https://x.com/getprodwok" target="_blank" rel="noopener noreferrer" aria-label="X (@getprodwok)"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg><span>X</span></a>
+          <a href="https://www.threads.com/@getprodwok" target="_blank" rel="noopener noreferrer" aria-label="Threads (@getprodwok)"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z" /></svg><span>Threads</span></a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <span>&copy; 2026 prodwok. Made by Shayan Saha.</span>
+        <a href="mailto:prodwok.support@gmail.com">prodwok.support@gmail.com</a>
+      </div>
+    </footer>
+
+    <script src="../app.js" defer></script>
+    <script src="../christmas.js" defer></script>
+  </body>
+</html>

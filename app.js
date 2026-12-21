@@ -2,7 +2,6 @@
   const THEME_KEY = 'prodwok-website-theme';
   const root = document.documentElement;
   const themeBtn = document.getElementById('theme-toggle');
-  const themeLabel = document.getElementById('theme-label');
 
   function getSavedTheme() {
     const saved = localStorage.getItem(THEME_KEY);
@@ -14,11 +13,9 @@
     const isDark = mode === 'dark' || (mode === 'system' && prefersDark);
     root.classList.toggle('dark', isDark);
     if (themeBtn) {
-      themeBtn.setAttribute('aria-label', `Theme: ${mode}. Click to switch.`);
-      themeBtn.title = `Theme: ${mode}`;
-    }
-    if (themeLabel) {
-      themeLabel.textContent = mode.charAt(0).toUpperCase() + mode.slice(1);
+      const label = isDark ? 'Switch to light mode' : 'Switch to dark mode';
+      themeBtn.setAttribute('aria-label', label);
+      themeBtn.title = label;
     }
   }
 
@@ -30,7 +27,8 @@
   });
 
   themeBtn?.addEventListener('click', () => {
-    currentTheme = currentTheme === 'light' ? 'dark' : currentTheme === 'dark' ? 'system' : 'light';
+    // Two-state: flip whatever is showing now; 'system' only applies until the first click.
+    currentTheme = root.classList.contains('dark') ? 'light' : 'dark';
     localStorage.setItem(THEME_KEY, currentTheme);
     applyTheme(currentTheme);
   });

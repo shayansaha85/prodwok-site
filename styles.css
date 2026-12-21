@@ -1654,3 +1654,27 @@ kbd {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Social icons, menu socials & footer columns */
+.social-links{display:flex;flex-wrap:wrap;align-items:center;gap:0.4rem}
+.social-links a{display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;padding:0;border:1px solid hsl(var(--border));border-radius:var(--radius);background:hsl(var(--card));color:hsl(var(--foreground));transition:background-color 140ms}
+.social-links a:hover{background:hsl(var(--accent))}
+.header-social{display:none}
+@media (min-width:1100px){.header-social{display:flex}}
+.header-social{gap:0.1rem;padding-right:0.5rem;border-right:1px solid hsl(var(--border))}
+.header-social a{width:1.9rem;height:1.9rem;border:0;background:transparent;color:hsl(var(--muted-foreground));transition:color 140ms,background-color 140ms}
+.header-social a:hover{background:hsl(var(--accent));color:hsl(var(--foreground))}
+.mobile-menu .menu-social{margin-top:0.35rem;padding:0.7rem 0.6rem 0;border-top:1px solid hsl(var(--border))}
+.footer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem}
+.footer-brand{grid-column:1/-1;display:flex;flex-direction:column;gap:0.6rem;max-width:19rem}
+.footer-brand-row{display:flex;align-items:center;gap:0.6rem;font-size:0.9rem}
+.footer-links.footer-col{flex-direction:column;align-items:flex-start;gap:0.55rem}
+.footer-heading{margin:0 0 0.2rem;font-size:0.72rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:inherit}
+.footer-col a,.footer-col .link-btn{display:inline-flex;align-items:center;gap:0.5rem;font-size:0.82rem;text-align:left}
+.footer-col svg{width:14px;height:14px;flex-shrink:0}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem 1rem;margin-top:2rem;padding-top:1.25rem;border-top:1px solid hsl(var(--border));font-size:0.76rem}
+.footer-bottom a:hover{color:hsl(var(--foreground))}
+@media (min-width:820px){.footer-grid{grid-template-columns:1.6fr repeat(3,minmax(0,1fr))}.footer-brand{grid-column:auto}}
+
+.theme-icon-moon,.dark .theme-icon-sun{display:none}
+.dark .theme-icon-moon{display:block}
