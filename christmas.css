@@ -549,3 +549,23 @@
     transition: none !important;
   }
 }
+
+/* Hide the blinking text caret on non-editable content (it appears with caret browsing, F7). */
+body { caret-color: transparent; }
+input, textarea, select, [contenteditable]:not([contenteditable="false"]) { caret-color: auto; }
+
+/* Launch pill: "New from prodwok" announcement for sizefoto, above the hero badge. */
+.launch-pill{display:inline-flex;align-items:center;gap:0.6rem;max-width:100%;min-height:2.5rem;margin-bottom:0.35rem;padding:0.35rem 1.05rem 0.35rem 0.4rem;border:1px solid hsl(var(--border));border-radius:999px;background:hsl(var(--card));color:hsl(var(--foreground));font-size:0.95rem;line-height:1.2;text-decoration:none;box-shadow:0 1px 2px hsl(220 20% 10% / 0.06),0 6px 20px -12px hsl(220 20% 10% / 0.3);transition:border-color 160ms,box-shadow 160ms,transform 160ms}
+.launch-pill:hover{border-color:hsl(var(--foreground) / 0.35);box-shadow:0 1px 2px hsl(220 20% 10% / 0.06),0 10px 28px -12px hsl(220 20% 10% / 0.4)}
+.launch-pill:active{transform:scale(0.98)}
+.launch-pill:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:3px}
+.launch-new{padding:0.28rem 0.62rem;border-radius:999px;background:hsl(var(--primary));color:hsl(var(--primary-foreground));font-size:0.72rem;font-weight:600;letter-spacing:0.05em;text-transform:uppercase}
+.launch-mark{flex-shrink:0;width:20px;height:20px}
+.launch-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.launch-text strong{font-weight:600;letter-spacing:-0.01em}
+.launch-sub{color:hsl(var(--muted-foreground))}
+.launch-arrow{flex-shrink:0;width:16px;height:16px;color:hsl(var(--muted-foreground));transition:transform 160ms}
+.launch-pill:hover .launch-arrow{transform:translateX(3px);color:hsl(var(--foreground))}
+@media (max-width:520px){.launch-pill{min-height:2.75rem;font-size:0.92rem}.launch-sub{display:none}}
+@media (prefers-reduced-motion:reduce){.launch-pill,.launch-arrow{transition:none}}
+.hero-stage .launch-pill{border-color:hsl(var(--foreground) / 0.18);background:hsl(var(--card) / 0.6);backdrop-filter:blur(6px)}
