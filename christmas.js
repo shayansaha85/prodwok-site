@@ -1,12 +1,27 @@
 (() => {
   // Countdown badge and advent doors
   const now = new Date();
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const sleeps = Math.round((new Date(now.getFullYear(), 11, 25) - today) / 864e5);
   const badge = document.getElementById('christmas-countdown');
-  if (badge && sleeps === 0) badge.textContent = 'Merry Christmas!';
-  else if (badge && sleeps > 0 && sleeps <= 31) {
-    badge.textContent = `${sleeps} ${sleeps === 1 ? 'sleep' : 'sleeps'} until Christmas`;
+  // Local system time, so midnight Dec 25 is the visitor's own midnight
+  function countdown() {
+    const t = new Date();
+    if (t.getMonth() === 11 && t.getDate() === 25) {
+      badge.textContent = 'Merry Christmas!';
+      badge.classList.add('is-christmas');
+      return;
+    }
+    const year = t.getMonth() === 11 && t.getDate() > 25 ? t.getFullYear() + 1 : t.getFullYear();
+    const s = Math.floor((new Date(year, 11, 25) - t) / 1000);
+    if (s > 31 * 86400) return;
+    const d = Math.floor(s / 86400);
+    const hms = [Math.floor(s / 3600) % 24, Math.floor(s / 60) % 60, s % 60]
+      .map((n) => String(n).padStart(2, '0')).join(':');
+    badge.textContent = `${d ? `${d}d ` : ''}${hms} until Christmas`;
+  }
+  if (badge) {
+    badge.style.fontVariantNumeric = 'tabular-nums';
+    countdown();
+    setInterval(countdown, 1000);
   }
 
   if (now.getMonth() === 11) {

@@ -569,3 +569,9 @@ input, textarea, select, [contenteditable]:not([contenteditable="false"]) { care
 @media (max-width:520px){.launch-pill{min-height:2.75rem;font-size:0.92rem}.launch-sub{display:none}}
 @media (prefers-reduced-motion:reduce){.launch-pill,.launch-arrow{transition:none}}
 .hero-stage .launch-pill{border-color:hsl(var(--foreground) / 0.18);background:hsl(var(--card) / 0.6);backdrop-filter:blur(6px)}
+
+/* Christmas Day badge: a little bigger than the countdown */
+#christmas-countdown.is-christmas {
+  font-size: 0.9rem;
+  padding: 0.3rem 0.85rem;
+}
