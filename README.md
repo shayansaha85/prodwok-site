@@ -4,6 +4,23 @@ Chronological record of changes from the initial release (`v1.0.0`) onward.
 
 ---
 
+## Folder structure
+
+```
+index.html, blog.html, privacy.html, 404.html   pages (their location is their public URL)
+blog/                                           blog posts
+assets/css/                                     styles.css, christmas.css
+assets/js/                                      app.js, christmas.js
+assets/images/                                  logos, wordmark, share banner, support QR
+assets/screenshots/{light,dark}/                app screenshots
+assets/fonts/                                   self-hosted fonts
+CNAME, robots.txt, sitemap.xml, site.webmanifest   must stay at the root
+```
+
+Entries before 2026-12-25 use the older paths (`styles.css`, `app.js` and `assets/logo*` at their previous locations).
+
+---
+
 ## 2026-12-20
 
 ### Christmas Theme

@@ -4,7 +4,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("assets/fonts/elsie-latin-regular.woff2") format("woff2");
+  src: url("../fonts/elsie-latin-regular.woff2") format("woff2");
 }
 
 /* Light theme: a clear winter morning */
@@ -93,7 +93,7 @@
 
 .dark .brand-mark,
 .site-footer .brand-mark {
-  content: url("assets/logo-santa-dark.webp");
+  content: url("../images/logo-santa-dark.webp");
   filter: none;
   mix-blend-mode: normal;
 }
