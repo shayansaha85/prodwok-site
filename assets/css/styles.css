@@ -1678,3 +1678,7 @@ kbd {
 
 .theme-icon-moon,.dark .theme-icon-sun{display:none}
 .dark .theme-icon-moon{display:block}
+
+/* Hide the blinking text caret on non-editable content (it appears with caret browsing, F7). */
+body { caret-color: transparent; }
+input, textarea, select, [contenteditable]:not([contenteditable="false"]) { caret-color: auto; }

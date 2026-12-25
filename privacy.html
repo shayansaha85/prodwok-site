@@ -6,15 +6,15 @@
     <title>Privacy Policy — prodwok</title>
     <meta
       name="description"
-      content="Privacy Policy for prodwok — the offline-first productivity desktop app and www.prodwok.com."
+      content="Privacy Policy for prodwok — the offline-first productivity app for desktop and Android, and www.prodwok.com."
     />
     <meta name="author" content="Shayan Saha" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://www.prodwok.com/privacy.html" />
 
-    <meta name="theme-color" content="#f3f8fb" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#09161b" media="(prefers-color-scheme: dark)" />
-    <link rel="icon" type="image/webp" href="assets/images/logo-santa-icon.webp" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0e10" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="assets/images/logo.png" />
     <link rel="apple-touch-icon" href="assets/images/logo.png" />
 
     <!-- Prevent theme flash before CSS paints -->
@@ -93,7 +93,6 @@
         }
       }
     </style>
-    <link rel="stylesheet" href="assets/css/christmas.css" />
   </head>
   <body>
     <a class="sr-only" href="#main-content">Skip to main content</a>
@@ -101,7 +100,7 @@
     <header class="site-header">
       <div class="container header-inner">
         <a href="index.html" class="brand-link" aria-label="prodwok home">
-          <img src="assets/images/logo-santa.webp" alt="prodwok icon" width="36" height="36" class="brand-mark" decoding="async" />
+          <img src="assets/images/logo-mark.webp" alt="prodwok icon" width="28" height="28" class="brand-mark" decoding="async" />
           <img src="assets/images/wordmark.webp" alt="prodwok" width="76" height="18" class="brand-wordmark" decoding="async" />
         </a>
 
@@ -188,7 +187,7 @@
             <p>
               The prodwok app does <strong>not</strong> require an account, login, or internet connection to run, and it
               does <strong>not</strong> collect, transmit, rent, or sell any personal data. Specifically, the
-              desktop app has:
+              desktop app and the Android app have:
             </p>
             <ul>
               <li>No user registration, email tracking, or profile accounts</li>
@@ -216,8 +215,14 @@
                 computer if you choose browser-style local storage.
               </li>
               <li>
+                <strong>Android app:</strong> Stored in the app’s private storage on your phone (an IndexedDB
+                database inside the app). Other apps cannot read it. Uninstalling the app or clearing its storage
+                deletes it.
+              </li>
+              <li>
                 <strong>Manual exports:</strong> JSON backups, Markdown notes, and PDF expense statements are
-                created only when you explicitly export them.
+                created only when you explicitly export them. On Android, an export opens the system Share sheet and
+                goes only to the app or place you pick.
               </li>
             </ul>
           </section>
@@ -230,10 +235,15 @@
             </p>
             <ul>
               <li>
-                <strong>Read Later website icons:</strong> When you view bookmarks saved in the Read Later
-                module, the app may request the website’s favicon icon using Google’s favicon lookup
+                <strong>Read Later website icons (desktop app only):</strong> When you view bookmarks saved in the Read Later
+                module, the desktop app may request the website’s favicon icon using Google’s favicon lookup
                 (<code class="mono">google.com/s2/favicons</code>) for the domain you saved. No tasks, notes, or
-                personal details are shared.
+                personal details are shared. The Android app never makes this request.
+              </li>
+              <li>
+                <strong>Android permissions:</strong> The Android app asks to show notifications so Pomodoro alerts
+                can reach you; Android schedules them on your phone and nothing is sent to a server. It also uses
+                vibration for a short tap when you long-press an item.
               </li>
               <li>
                 <strong>External links &amp; voluntary support:</strong> Clicking a saved bookmark or choosing
@@ -282,7 +292,8 @@
               You own 100% of your data. At any time you can export a full JSON backup from Settings, switch or
               reset your workspace folder, or permanently delete all local data by removing the
               <code class="mono">Documents\.prodwok</code> folder (and <code class="mono">~/.prodwok-workspace.json</code>)
-              and uninstalling the app.
+              and uninstalling the app. On Android, uninstall prodwok or clear its storage in
+              <strong>Settings › Apps › prodwok › Storage</strong> to delete everything.
             </p>
           </section>
 
@@ -302,7 +313,7 @@
       <div class="container footer-grid">
         <div class="footer-brand">
           <div class="footer-brand-row">
-            <img src="assets/images/logo-santa.webp" alt="prodwok icon" width="30" height="30" class="brand-mark" style="width: 30px; height: 30px;" loading="lazy" decoding="async" />
+            <img src="assets/images/logo-mark.webp" alt="prodwok icon" width="20" height="20" class="brand-mark" style="width: 20px; height: 20px;" loading="lazy" decoding="async" />
             <strong>prodwok</strong>
           </div>
           <p>Offline desktop productivity app. Your data stays on your device.</p>
@@ -338,6 +349,5 @@
     </footer>
 
     <script src="assets/js/app.js" defer></script>
-    <script src="assets/js/christmas.js" defer></script>
   </body>
 </html>

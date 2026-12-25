@@ -7,8 +7,8 @@
     <meta name="description" content="The page you are looking for could not be found on prodwok." />
     <meta name="robots" content="noindex, nofollow" />
 
-    <meta name="theme-color" content="#f3f8fb" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#09161b" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0e10" media="(prefers-color-scheme: dark)" />
 
     <!-- Resolve relative assets from site root on HTTP/HTTPS nested 404 URLs, while keeping file:// preview working -->
     <script>
@@ -19,7 +19,7 @@
       }
     </script>
 
-    <link rel="icon" type="image/webp" href="assets/images/logo-santa-icon.webp" />
+    <link rel="icon" type="image/png" href="assets/images/logo.png" />
     <link rel="apple-touch-icon" href="assets/images/logo.png" />
 
     <!-- Prevent theme flash before CSS paints -->
@@ -55,8 +55,11 @@
 
 .theme-icon-moon,.dark .theme-icon-sun{display:none}
 .dark .theme-icon-moon{display:block}
+
+/* Hide the blinking text caret on non-editable content (it appears with caret browsing, F7). */
+body { caret-color: transparent; }
+input, textarea, select, [contenteditable]:not([contenteditable="false"]) { caret-color: auto; }
 </style>
-    <link rel="stylesheet" href="assets/css/christmas.css" />
   </head>
   <body>
     <a class="sr-only" href="#main-content">Skip to main content</a>
@@ -64,7 +67,7 @@
     <header class="site-header">
       <div class="container header-inner">
         <a href="index.html" class="brand-link" aria-label="prodwok home">
-          <img src="assets/images/logo-santa.webp" alt="prodwok icon" width="36" height="36" class="brand-mark" decoding="async" />
+          <img src="assets/images/logo-mark.webp" alt="prodwok icon" width="28" height="28" class="brand-mark" decoding="async" />
           <img src="assets/images/wordmark.webp" alt="prodwok" width="76" height="18" class="brand-wordmark" decoding="async" />
         </a>
 
@@ -134,12 +137,12 @@
       </div>
     </header>
 
-    <main id="main-content" class="notfound-main" data-snow>
+    <main id="main-content" class="notfound-main">
       <div class="container">
         <div class="card notfound-card">
           <span class="badge mono">Error 404</span>
           <div class="notfound-code">404</div>
-          <h1 class="notfound-title">Lost in the snow</h1>
+          <h1 class="notfound-title">Page not found</h1>
           <p class="muted-copy">
             The page you’re looking for doesn’t exist or may have been moved.
           </p>
@@ -155,7 +158,7 @@
       <div class="container footer-grid">
         <div class="footer-brand">
           <div class="footer-brand-row">
-            <img src="assets/images/logo-santa.webp" alt="prodwok icon" width="30" height="30" class="brand-mark" style="width: 30px; height: 30px;" loading="lazy" decoding="async" />
+            <img src="assets/images/logo-mark.webp" alt="prodwok icon" width="20" height="20" class="brand-mark" style="width: 20px; height: 20px;" loading="lazy" decoding="async" />
             <strong>prodwok</strong>
           </div>
           <p>Offline desktop productivity app. Your data stays on your device.</p>
@@ -191,6 +194,5 @@
     </footer>
 
     <script src="assets/js/app.js" defer></script>
-    <script src="assets/js/christmas.js" defer></script>
   </body>
 </html>
