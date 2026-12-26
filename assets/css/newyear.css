@@ -1,0 +1,336 @@
+/* New Year theme. Loads after the base styles and only overrides them.
+   Light mode is daytime with kites, dark mode is night with lit windows and fireworks. */
+:root {
+  --background: 210 50% 98%;
+  --secondary: 210 36% 94.5%;
+  --accent: 210 34% 92%;
+  --border: 211 26% 87%;
+
+  --sky: #cfe4f5;
+  --count: #a14806;
+  --tower: #ccd8e4;
+  --win: #e9f0f6;
+  --win-past: #a9bbcd;
+  --win-today: #d9722b;
+}
+
+.dark {
+  --background: 220 10% 5.5%;
+  --secondary: 220 8% 13%;
+  --accent: 220 8% 15%;
+  --border: 220 8% 17%;
+
+  --count: #f5cd79;
+  --tower: #1a1c20;
+  --win: #303339;
+  --win-past: #f5cd79;
+  --win-today: #ffffff;
+}
+
+/* Day fades into night instead of snapping */
+:where(body, .site-header, .site-footer, .section, .card, .scene, .city-note) {
+  transition: background-color 0.7s ease, border-color 0.7s ease;
+}
+
+.hero {
+  padding-top: 0;
+}
+
+/* A scene: sky, kites or fireworks, and the city. Used by the hero and above every footer */
+.scene {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.5rem;
+  background-color: hsl(var(--background));
+}
+
+.hero-stage {
+  min-height: min(100svh - 3.75rem, 56rem);
+  padding-top: clamp(2rem, 6svh, 4.75rem);
+}
+
+.closing-scene {
+  min-height: 25rem;
+  padding-top: 3.5rem;
+}
+
+.scene > * {
+  position: relative;
+  z-index: 1;
+}
+
+.scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--sky), transparent 85%);
+  transition: opacity 0.9s ease;
+}
+
+.closing-scene::before {
+  background: linear-gradient(transparent, var(--sky));
+}
+
+.dark .scene::before {
+  opacity: 0;
+}
+
+/* The sun sets as the moon rises */
+.scene > .orb {
+  position: absolute;
+  z-index: 0;
+  top: 9%;
+  right: 9%;
+  width: clamp(2rem, 4.5vw, 3.75rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ffd67d;
+  transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s ease;
+}
+
+.scene > .moon {
+  background: #e8eaee;
+}
+
+.dark .scene > .sun,
+:root:not(.dark) .scene > .moon {
+  opacity: 0;
+  transform: translateY(9rem);
+}
+
+.scene > .sky {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Countdown: one quiet line; the year itself stands on the rooftops */
+.countdown-line {
+  font-size: 1rem;
+  line-height: 1.3;
+  color: hsl(var(--muted-foreground));
+}
+
+.closing-scene .countdown-line {
+  margin: 0 auto;
+}
+
+.countdown {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: hsl(var(--foreground));
+}
+
+/* City: twelve towers, one window per day of the year */
+.city > svg {
+  display: block;
+  width: 100%;
+  max-width: 1060px;
+  height: auto;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+/* The year as a rooftop sign: painted by day, lit at night */
+.sign {
+  fill: #3b4a5e;
+  font-weight: 800;
+  letter-spacing: 0.045em;
+  text-anchor: middle;
+  transition: fill 0.7s ease;
+}
+.sign-frame { fill: none; stroke: #93a3b6; transition: stroke 0.7s ease; }
+.dark .sign { fill: #ffd98a; filter: drop-shadow(0 0 5px #ffb347) drop-shadow(0 0 16px #ff9a2e99); }
+.dark .sign-frame { stroke: #3a4356; }
+
+.tower { fill: var(--tower); transition: fill 0.7s ease; }
+/* --d staggers the windows, so the city lights up bit by bit at nightfall */
+.win { fill: var(--win); transition: fill 0.35s ease var(--d); }
+.win.lit { fill: var(--win-past); }
+.win.today { fill: var(--win-today); animation: today 1.8s ease-in-out infinite alternate; }
+/* Starts after nightfall has lit the city: dims, comes back in colour, then returns to gold */
+.dark .win.party { animation: party var(--t) var(--w) ease-in-out infinite; }
+@keyframes party {
+  0%, 100% { fill: var(--win-past); }
+  7% { fill: #5c4d30; }
+  13%, 52% { fill: var(--c); }
+  59% { fill: #5c4d30; }
+  65% { fill: var(--win-past); }
+}
+@keyframes today { to { opacity: 0.4; } }
+
+/* Pops up now and then above the rooftops; clicks pass through it to the sky */
+.sky-hint {
+  position: absolute;
+  bottom: calc(100% + 0.2rem);
+  left: 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid hsl(var(--border));
+  border-radius: 999px;
+  background: hsl(var(--card));
+  color: hsl(var(--foreground));
+  font-size: 0.84rem;
+  font-weight: 500;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 0.6rem);
+  transition: opacity 0.4s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sky-hint.is-shown {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.sky-hint svg {
+  width: 1rem;
+  height: 1rem;
+  color: var(--count);
+}
+
+/* With room beside the text, it takes turns on the left and right */
+@media (min-width: 1100px) {
+  .sky-hint { left: calc(50% - 24rem); }
+  .sky-hint.is-right { left: calc(50% + 24rem); }
+}
+
+.city-note {
+  padding: 0.9rem 1rem 1.1rem;
+  border-top: 1px solid hsl(var(--border));
+  background-color: hsl(var(--background));
+  font-size: 0.82rem;
+  color: hsl(var(--muted-foreground));
+  text-align: center;
+  text-wrap: balance;
+}
+
+@media (max-width: 639px) {
+  .scene > .orb {
+    top: 1rem;
+    right: 1rem;
+    width: 1.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .win.today, .dark .win.party { animation: none; }
+  .win, .tower, .scene::before, .scene > .orb { transition: none; }
+  :where(body, .site-header, .site-footer, .section, .card, .scene, .city-note) { transition: none; }
+}
+
+/* Window game */
+.game {
+  display: grid;
+  justify-items: center;
+  gap: 1.75rem;
+  text-align: center;
+}
+
+.game .section-head {
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.game-panel {
+  display: grid;
+  justify-items: center;
+  gap: 1.1rem;
+}
+
+.game-stats {
+  display: flex;
+  gap: 1.75rem;
+  margin: 0;
+  font-size: 0.85rem;
+  color: hsl(var(--muted-foreground));
+}
+
+.game-stats div {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.game-stats dd {
+  min-width: 2ch;
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+  color: var(--count);
+}
+
+.game-start {
+  min-width: 9rem;
+}
+
+.game-start:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.game-result {
+  min-height: 1.65em;
+  font-size: 0.9rem;
+  color: hsl(var(--muted-foreground));
+}
+
+.game-tower {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+  width: min(100%, 19rem);
+  padding: 1rem 1rem 1.75rem;
+  border-radius: 0.4rem 0.4rem 0 0;
+  background: var(--tower);
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.pane {
+  aspect-ratio: 1 / 0.9;
+  padding: 0;
+  border: 0;
+  border-radius: 0.25rem;
+  background: var(--win-past);
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.12s ease;
+}
+
+.dark .pane {
+  background: var(--win);
+}
+
+.pane:disabled {
+  cursor: default;
+}
+
+.pane.is-lit,
+.dark .pane.is-lit {
+  background: #ffc23d;
+  box-shadow: 0 0.2rem 1.1rem rgba(255, 178, 41, 0.55);
+}
+
+@media (min-width: 820px) {
+  .game {
+    grid-template-columns: 1fr auto;
+    justify-items: start;
+    align-items: center;
+    text-align: left;
+  }
+  .game .section-head { align-self: end; align-items: flex-start; }
+  .game-panel { grid-column: 1; align-self: start; justify-items: start; }
+  .game-tower { grid-column: 2; grid-row: 1 / 3; width: 21rem; }
+}

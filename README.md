@@ -9,8 +9,8 @@ Chronological record of changes from the initial release (`v1.0.0`) onward.
 ```
 index.html, blog.html, privacy.html, 404.html   pages (their location is their public URL)
 blog/                                           blog posts
-assets/css/                                     styles.css
-assets/js/                                      app.js
+assets/css/                                     styles.css, newyear.css
+assets/js/                                      app.js, newyear.js, game.js
 assets/images/                                  logos, wordmark, share banner, support QR
 assets/screenshots/{light,dark}/                app screenshots
 assets/fonts/                                   self-hosted fonts
@@ -18,6 +18,19 @@ CNAME, robots.txt, sitemap.xml, site.webmanifest   must stay at the root
 ```
 
 Entries before 2026-12-25 use the older paths (`styles.css`, `app.js` and `assets/logo*` at their previous locations).
+
+---
+
+## 2026-12-26
+
+### New Year Theme
+- **Seasonal layer:** Added `newyear.css` and `newyear.js` to every page, loaded after the base files. `styles.css` and `app.js` are unchanged, so reverting this commit restores the regular site.
+- **Day and night:** Light mode is daytime with a sun and flying kites. Dark mode is night with a moon, lit windows and fireworks. The theme button fades between them.
+- **Scenes:** The homepage opens with the scene, and `newyear.js` adds a shorter one above the footer on every page.
+- **Countdown:** One quiet line above the headline, with the year as a rooftop sign that lights up at night. Counts to the visitor's own local midnight, then shows "Happy New Year" through January. The target year is worked out from the date.
+- **Skyline:** Twelve towers, one per month, with one window per day of the year. In January every window is lit. At night some windows flicker between colours.
+- **Game:** "Keep the lights on" (`game.js`, `#play` on the homepage): tap windows while they are lit, 20 seconds a round. Touch, mouse, or arrow keys and Enter. The best score is kept in the browser (`prodwok-website-game-best`).
+- **Interaction:** Clicking the sky flies a kite or launches a firework, and a small hint above the rooftops says so now and then. Animation pauses off screen, and reduced motion gets a still frame.
 
 ---
 
